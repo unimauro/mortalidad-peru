@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Homicidios en el Perú: la tasa oficial y la cifra del INEI</title>
+<meta name="description" content="La tasa de homicidios del Perú según el conteo oficial del CEIC-INEI (10.7 por 100 mil en 2025), la tendencia mes a mes del certificado de defunción, la controversia por la salida del jefe del INEI y un pronóstico 2026–2027 con dos lecturas.">
+<link rel="canonical" href="https://unimauro.github.io/mortalidad-peru/homicidios.html">
+<meta name="theme-color" content="#b3122b">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Carlos Mauro Cárdenas Fernández">
+<meta name="keywords" content="homicidios Perú, tasa de homicidios Perú, CEIC-INEI, INEI Gaspar Morán, 10.7 por 100 mil, SINADEF homicidios, pronóstico homicidios 2026, seguridad ciudadana Perú, mortalidad Perú">
+<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('mp-theme')||'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
+<!-- Google Analytics (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9EPCTRBQ9N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9EPCTRBQ9N');
+</script>
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Observatorio de Mortalidad del Perú">
+<meta property="og:title" content="Homicidios en el Perú: la tasa oficial y la cifra del INEI">
+<meta property="og:description" content="La tasa oficial subió a 10.7 por 100 mil en 2025. En diciembre de 2026 removieron al jefe del INEI en medio de una disputa sobre esa cifra. Tendencia mes a mes y pronóstico 2026–2027.">
+<meta property="og:url" content="https://unimauro.github.io/mortalidad-peru/homicidios.html">
+<meta property="og:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-suicidios.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Homicidios en el Perú: la tasa oficial y la cifra del INEI">
+<meta name="twitter:description" content="La tasa oficial subió a 10.7 por 100 mil en 2025. Removieron al jefe del INEI en medio de una disputa sobre esa cifra. Tendencia mes a mes y pronóstico 2026–2027.">
+<meta name="twitter:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-suicidios.png">
+<!-- Favicon -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Homicidios en el Perú: la tasa oficial y la cifra del INEI",
+  "description": "Tasa de homicidios del Perú (CEIC-INEI), tendencia mensual del certificado de defunción, la controversia por la salida del jefe del INEI y un pronóstico 2026–2027.",
+  "url": "https://unimauro.github.io/mortalidad-peru/homicidios.html",
+  "inLanguage": "es-PE",
+  "author": {"@type": "Person", "name": "Carlos Mauro Cárdenas Fernández"},
+  "publisher": {"@type": "Organization", "name": "Observatorio de Mortalidad del Perú"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" style="text-decoration:none"><span class="dot"></span> Mortalidad&nbsp;Perú</a>
+    <nav id="nav" aria-label="Secciones de la página">
+      <a href="#homicidios">Tasa oficial</a>
+      <a href="#homicidios-mes">Mes a mes</a>
+      <a href="#inei">Cifra del INEI</a>
+      <a href="#pronostico">Pronóstico</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="suicidios-homicidios.html">Suicidios</a>
+    </nav>
+    <div class="top-act">
+      <a class="volver" href="./">← Observatorio</a>
+      <button class="iconbtn" id="themeBtn" title="Modo claro/oscuro" aria-label="Cambiar tema">◑</button>
+      <button class="iconbtn menuBtn" id="menuBtn" aria-label="Menú" aria-expanded="false" aria-controls="drawer">☰</button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Menú lateral" inert>
+  <div class="brand" style="font-size:19px"><span class="dot"></span> Mortalidad&nbsp;Perú</div>
+  <nav class="dnav" aria-label="Secciones de la página">
+    <a href="#homicidios">Tasa oficial y subregistro</a>
+    <a href="#homicidios-mes">Homicidios mes a mes</a>
+    <a href="#inei">La cifra del INEI, en disputa</a>
+    <a href="#pronostico">Pronóstico 2026–2027</a>
+    <a href="#fuentes">Fuentes y método</a>
+    <a href="suicidios-homicidios.html">Suicidios: el mapa viral →</a>
+    <a class="home" href="./">← Volver al observatorio</a>
+  </nav>
+  <div class="apoyo">
+    <strong>Apoya este observatorio ☕</strong>
+    <p>Es un proyecto independiente y sin fines de lucro. Si te resulta útil, puedes invitar un café:</p>
+    <div class="pay"><span>Yape / Plin</span><b>940 584 307</b></div>
+    <a class="paybtn" href="https://paypal.me/unimauro" target="_blank" rel="noopener">Apoyar con PayPal →</a>
+  </div>
+  <div class="author">
+    Investigación y desarrollo:<br><b>Carlos Mauro Cárdenas Fernández</b><br>
+    <a href="https://github.com/unimauro/mortalidad-peru" target="_blank" rel="noopener">github.com/unimauro/mortalidad-peru</a>
+  </div>
+</aside>
+
+<main id="contenido">
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="kicker">Observatorio de Mortalidad · Perú</div>
+      <h1>Homicidios en el Perú: la tasa oficial <em>sube</em>, y removieron al jefe del INEI</h1>
+      <p class="lead">El conteo oficial del CEIC-INEI llegó a <b>10.7 homicidios por cada 100 mil habitantes</b> en 2025, su nivel más alto de la serie. En diciembre de 2026, el jefe del INEI dejó el cargo en medio de una controversia sobre esa cifra. Aquí: la tasa por fuente, la tendencia mes a mes, qué está en disputa y un pronóstico 2026–2027.</p>
+      <div class="card" style="margin-top:4px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <div style="flex:1;min-width:190px">
+          <div class="kicker" style="margin:0">Resumen en audio · voz Emilia (IA)</div>
+          <strong>Escúchalo en 2 minutos</strong>
+        </div>
+        <audio controls preload="none" style="width:100%;max-width:320px" src="assets/audio/resumen-suicidios-homicidios.mp3">Tu navegador no admite audio. <a href="assets/audio/resumen-suicidios-homicidios.mp3">Descargar MP3</a></audio>
+      </div>
+    </div>
+    <figure class="hero-vis">
+      <div class="card" style="height:100%">
+        <div class="eyebrow">2025 · conteo oficial</div>
+        <div style="font-size:54px;font-weight:700;color:var(--brand);line-height:1.05;font-family:var(--serif,serif)">10.7</div>
+        <p class="hint" style="margin:.2em 0 10px">homicidios por 100 mil habitantes (CEIC-INEI). Equivale a <b>3,675</b> homicidios contados en el año.</p>
+        <div class="eyebrow" style="margin-top:8px">Acumulado 2017–2025</div>
+        <div style="font-size:30px;font-weight:700;color:var(--ink)">25,186</div>
+        <p class="hint" style="margin:.2em 0 0">homicidios contados por el CEIC-INEI en nueve años.</p>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="blk" id="homicidios">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Perú · homicidios</div>
+      <h2>Sí hay un conteo oficial, y el certificado se queda corto</h2>
+      <p>El CEIC-INEI cuenta los homicidios uno a uno con registros policiales y fiscales. El certificado de defunción (SINADEF) capta solo una parte: por eso sirve para medir cuánto se pierde, pero no para fijar el nivel.</p>
+    </div>
+    <div class="card">
+      <h3>Tasa de homicidio en el Perú, por fuente</h3>
+      <p class="hint">Por 100 mil habitantes. La franja es el intervalo de incertidumbre de la OMS.</p>
+      <div class="chart tall" id="ch_hom"></div>
+      <div class="note" id="homNote" style="margin-top:12px"></div>
+      <div class="cfoot"><span>CEIC-INEI · OMS (GHO) · SINADEF</span><button data-csv="hom">Descargar CSV</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="homicidios-mes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Perú · tendencia mensual</div>
+      <h2>Homicidios mes a mes</h2>
+      <p>El conteo oficial del CEIC-INEI es anual. Para leer la tendencia dentro del año usamos el certificado de defunción: un piso que subcuenta, pero que se mueve en la misma dirección.</p>
+    </div>
+    <div class="card">
+      <h3>Homicidios mes a mes, según el certificado de defunción</h3>
+      <p class="hint">Certificados de SINADEF con la casilla «homicidio», por mes. Es un <b>piso</b>: subcuenta frente al conteo oficial del CEIC-INEI y los últimos meses están incompletos por el rezago de registro (franja sombreada). Sirve para leer la <b>tendencia</b>, no el nivel exacto.</p>
+      <div class="chart tall" id="ch_hom_mensual"></div>
+      <div class="note" id="homMensualNote" style="margin-top:12px"></div>
+      <div class="cfoot"><span>SINADEF (MINSA), casilla de muerte violenta</span><a href="data/processed/homicidios_mensual.json">Descargar datos (JSON)</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="inei">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Diciembre de 2026 · actualidad</div>
+      <h2>La cifra del INEI, en disputa</h2>
+      <p>Mientras la tasa oficial sube, el jefe del INEI fue removido en medio de una controversia sobre cómo se mide.</p>
+    </div>
+    <div class="card" style="border-left:4px solid var(--brand)">
+      <h3>Quisieron bajar la tasa de homicidios, y salió el jefe del INEI</h3>
+      <p>El 8 de diciembre de 2026, <b>Gaspar Morán</b> dejó la jefatura del INEI y denunció que la Presidencia del Consejo de Ministros (PCM) presionó su salida, y que el entonces comandante general de la PNP, <b>Óscar Arriola</b>, le pidió modificar a la baja la estadística oficial de homicidios.</p>
+      <p>El punto en disputa es la tasa de 2025: el INEI la estimó en <b>10.7 por cada 100 mil habitantes</b>, mientras la propuesta policial rondaba <b>7</b>. El propio <a href="https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf" target="_blank" rel="noopener">informe técnico del CEIC-INEI</a> marca la cifra de 2025 como <b>estimación (E/) sujeta a actualización</b>. La serie que cita Morán sube de 8.6 (2021) a 9.3 (2023), 10.1 (2024) y 10.7 (2025).</p>
+      <p class="hint">Reportamos la controversia; 10.7 es el valor publicado oficialmente (informe de enero de 2026, conservado en el <a href="data/snapshots/MANIFIESTO.json">archivo de preservación</a> de este observatorio). La curva mensual de arriba, que proviene de un registro distinto —el certificado de defunción—, también sube en el mismo periodo. Fuentes: <a href="https://larepublica.pe/politica/2026/12/08/gaspar-moran-tras-ser-removido-del-inei-la-pnp-no-quiere-reconocer-una-tasa-de-107-homicidios-diarios-hnews-372872" target="_blank" rel="noopener">La República</a>, <a href="https://www.latercera.com/mundo/noticia/destituido-jefe-del-instituto-nacional-de-estadistica-de-peru-denuncia-supuestos-intentos-para-modificar-las-cifras-de-homicidios/" target="_blank" rel="noopener">La Tercera</a>, <a href="https://altavoz.pe/politica/exjefe-del-inei-denuncia-que-general-oscar-arriola-le-pidio-maquillar-las-cifras-de-homicidios-en-la-estadistica-oficial/" target="_blank" rel="noopener">Altavoz</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="pronostico">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Hacia dónde va · dos lecturas</div>
+      <h2>¿Seguirá subiendo en 2026 y 2027?</h2>
+      <p>Dos maneras de estimarlo, ninguna oficial, para dimensionar el rango hacia dónde va la tasa.</p>
+    </div>
+    <div class="card">
+      <p class="hint">La <b>tendencia</b> lineal 2021–2025 (línea ámbar punteada, con franja de ±1 error estándar) proyecta 2026 y 2027. El <b>nowcast de año corrido</b> (rombo verde) compara cuánto llevamos de 2026 frente al mismo tramo de 2025 con el certificado SINADEF. La línea de puntos marca dónde empieza la proyección.</p>
+      <div class="chart tall" id="ch_hom_pron"></div>
+      <div id="pronStats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px"></div>
+      <div class="note" id="pronNote" style="margin-top:12px"></div>
+      <div class="cfoot"><span>Proyección sobre CEIC-INEI</span><a href="data/processed/homicidios_pronostico.json">Descargar datos (JSON)</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="fuentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Transparencia</div>
+      <h2>Fuentes, método y preservación</h2>
+    </div>
+    <div class="card">
+      <ul style="margin:0;padding-left:1.1em;line-height:1.7">
+        <li><b>Conteo oficial:</b> CEIC-INEI, <a href="https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf" target="_blank" rel="noopener">informe técnico «Evolución de la tasa de homicidios 2022–2025»</a>. El INEI advierte que 2019 en adelante no es estrictamente comparable con años previos, y que 2025 es estimación preliminar.</li>
+        <li><b>Estimación internacional:</b> OMS, Global Health Observatory (edición GHE 2021).</li>
+        <li><b>Certificado de defunción:</b> SINADEF (MINSA), casilla de muerte violenta y código CIE-10 X85–Y09. Subcuenta: es un piso, no el nivel real.</li>
+        <li><b>Preservación:</b> guardamos una copia fechada de cada fuente, con su huella SHA-256, en el <a href="data/snapshots/MANIFIESTO.json">archivo de preservación</a> de este observatorio.</li>
+        <li><b>Más contexto:</b> la discusión completa sobre la calidad del dato y el registro está en la página de <a href="suicidios-homicidios.html#calidad">verificación de suicidios y homicidios</a>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <strong>¿De qué morimos en el Perú?</strong><br>
+      Observatorio de datos abiertos · sin fines de lucro · código bajo licencia MIT.<br>
+      Investigación y desarrollo: <b>Carlos Mauro Cárdenas Fernández</b>.<br>
+      <a href="./">← Volver al observatorio</a> · <a href="https://github.com/unimauro/mortalidad-peru" target="_blank" rel="noopener">Repositorio en GitHub →</a>
+    </div>
+    <div class="apoyo-foot">
+      <strong>Apoya este observatorio ☕</strong>
+      <div class="pay"><span>Yape / Plin</span><b>940 584 307</b></div>
+      <a class="paybtn" href="https://paypal.me/unimauro" target="_blank" rel="noopener">Apoyar con PayPal →</a>
+    </div>
+    <div>
+      <div class="ayuda" role="note" aria-label="Seguridad ciudadana">
+        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        <div>Emergencias en el Perú: <a href="tel:105">105</a> (PNP) · <a href="tel:1818">1818</a> (Mininter).</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.6.0/echarts.min.js"></script>
+<script>
+const THEME_KEY='mp-theme';
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const $=id=>document.getElementById(id);
+const f1=v=>v==null?'—':Number(v).toLocaleString('es-PE',{minimumFractionDigits:1,maximumFractionDigits:1});
+const f0=v=>v==null?'—':Number(v).toLocaleString('es-PE');
+const FONT='Inter, system-ui, sans-serif';
+const charts={}, legNames={}; let D=null, HM=null, PR=null, ANIM=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function base(){
+  const ink=css('--ink'),soft=css('--ink-soft'),line=css('--line');
+  return {
+    animation:ANIM,
+    textStyle:{fontFamily:FONT,color:ink},
+    grid:{left:6,right:16,top:34,bottom:6,containLabel:true},
+    legend:{show:false},
+    tooltip:{trigger:'axis',confine:true,backgroundColor:css('--card'),borderColor:line,padding:[9,12],
+      textStyle:{color:ink,fontSize:12.5},extraCssText:'border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.16);',
+      axisPointer:{lineStyle:{color:soft,opacity:.5}},
+      valueFormatter:v=>v==null?'sin dato':f1(v)},
+    xAxis:{type:'category',axisLine:{lineStyle:{color:line}},axisLabel:{color:soft,hideOverlap:true},axisTick:{show:false}},
+    yAxis:{type:'value',axisLabel:{color:soft},splitLine:{lineStyle:{color:line}},name:'por 100 mil',nameGap:14,nameTextStyle:{color:soft,fontSize:11,align:'left'}}
+  };
+}
+function leyenda(id,series){
+  const el=$(id); if(!el) return []; let lg=$('leg_'+id);
+  const it=(series||[]).filter(s=>s.name&&s.name[0]!=='_').map(s=>({name:s.name,
+    tipo:s.type==='bar'?'bar':(s.lineStyle&&s.lineStyle.type==='dashed'?'dash':'line'),
+    color:(s.itemStyle&&s.itemStyle.color)||(s.lineStyle&&s.lineStyle.color)}));
+  if(!it.length){ if(lg) lg.remove(); return []; }
+  if(!lg){ lg=document.createElement('div'); lg.className='leg'; lg.id='leg_'+id; lg.setAttribute('role','group');
+    lg.setAttribute('aria-label','Series del gráfico'); el.parentNode.insertBefore(lg,el); }
+  legNames[id]=it.map(x=>x.name);
+  const b=(series||[]).find(s=>s.name==='_hi');
+  lg.innerHTML=it.map((x,i)=>`<button type="button" class="lg" aria-pressed="true" data-i="${i}" title="Mostrar u ocultar esta serie"><i class="sw ${x.tipo}" style="color:${x.color}"></i>${x.name}</button>`).join('')+
+    (b?`<span class="lg"><i class="sw band" style="color:${b.areaStyle.color}"></i>Intervalo de incertidumbre (OMS)</span>`:'');
+  return legNames[id];
+}
+function draw(id,opt,conLeyenda){
+  if(!$(id)) return;
+  if(!charts[id]) charts[id]=echarts.init($(id));
+  const b=base(), names=conLeyenda===false?[]:leyenda(id,opt.series);
+  charts[id].setOption(Object.assign({},b,opt,{
+    xAxis:Object.assign({},b.xAxis,opt.xAxis||{}),
+    yAxis:Object.assign({},b.yAxis,opt.yAxis||{}),
+    tooltip:Object.assign({},b.tooltip,opt.tooltip||{}),
+    grid:Object.assign({},b.grid,opt.grid||{}),
+    legend:{show:false,data:names}
+  }),true);
+}
+const line=(name,data,color,extra)=>Object.assign({name,type:'line',data,symbol:'circle',symbolSize:6,lineStyle:{width:2.5,color},itemStyle:{color},connectNulls:false,emphasis:{focus:'series'}},extra||{});
+function banda(lo,hi,color){
+  return [
+    {name:'_lo',type:'line',data:lo,stack:'b'+color,symbol:'none',lineStyle:{opacity:0},tooltip:{show:false},silent:true},
+    {name:'_hi',type:'line',data:hi.map((h,i)=>h==null||lo[i]==null?null:+(h-lo[i]).toFixed(2)),stack:'b'+color,symbol:'none',
+     lineStyle:{opacity:0},areaStyle:{color,opacity:.16},tooltip:{show:false},silent:true}
+  ];
+}
+
+// ---- tasa de homicidio por fuente (CEIC / OMS / SINADEF) ----
+function render(){
+  if(!D) return;
+  const P=D.peru, yrs=P.map(p=>p.anio);
+  const c1=css('--c1'),c3=css('--c3'),c8=css('--c8'),brand=css('--brand');
+  const hLo=P.map(p=>p.homicidio.oms?p.homicidio.oms.lo:null), hHi=P.map(p=>p.homicidio.oms?p.homicidio.oms.hi:null);
+  const nH=['CEIC-INEI (conteo oficial)','OMS, estimación (edición GHE 2021)','SINADEF: casilla «homicidio»','SINADEF: código CIE-10 X85–Y09'];
+  draw('ch_hom',{xAxis:{data:yrs},series:[
+    ...banda(hLo,hHi,c1),
+    line(nH[0],P.map(p=>p.homicidio.ceic_tasa),brand,{markLine:{silent:true,symbol:'none',lineStyle:{color:css('--ink-soft'),type:'dashed',width:1},
+      label:{formatter:'cambio de método',color:css('--ink-soft'),fontSize:11,position:'insideEndTop'},data:[{xAxis:yrs.indexOf(2019)}]}}),
+    line(nH[1],P.map(p=>p.homicidio.oms?p.homicidio.oms.v:null),c1),
+    line(nH[2],P.map(p=>p.homicidio.sinadef_campo_tasa),c3),
+    line(nH[3],P.map(p=>p.homicidio.sinadef_cie_tasa),c8)
+  ]});
+  const pUlt=P[P.length-1], h=pUlt.homicidio;
+  $('homNote').innerHTML=`En ${pUlt.anio} el CEIC-INEI registró <b>${f0(h.ceic_n)}</b> homicidios. El certificado de defunción marcó ${f0(h.sinadef_campo_n)} (${Math.round(h.sinadef_campo_n/h.ceic_n*100)}%) y solo ${f0(h.sinadef_cie_n)} (${Math.round(h.sinadef_cie_n/h.ceic_n*100)}%) llevan código CIE-10 de agresión. Si el certificado pierde esa proporción de homicidios, que sí tienen un conteo independiente, no hay razón para suponer que capta bien otras causas externas. <br><br><b>Tres cautelas.</b> El INEI advierte que 2019 en adelante «no son estrictamente comparables» con los años anteriores (cambió la clasificación de delitos y la proyección de población). El valor ${pUlt.anio} del CEIC es una estimación preliminar, en proceso de validación. Y la serie de la OMS sigue en su edición anterior: su intervalo contiene la cifra del CEIC.`;
+}
+
+// ---- homicidios mes a mes (SINADEF, casilla) — piso/proxy de tendencia ----
+function renderMensual(){
+  if(!HM) return;
+  const c3=css('--c3'), brand=css('--brand'), soft=css('--ink-soft');
+  const L=HM.labels, h=HM.homicidio;
+  const prov=new Set(HM.meta&&HM.meta.provisionales||[]);
+  const fp=L.findIndex(x=>prov.has(x));
+  const lastC=(fp>=0?fp:L.length)-1;
+  const ma=L.map((_,i)=>{ if(i<11||i>lastC) return null; let s=0; for(let k=i-11;k<=i;k++) s+=h[k]; return +(s/12).toFixed(1); });
+  draw('ch_hom_mensual',{
+    xAxis:{data:L,axisLabel:{color:soft,hideOverlap:true,formatter:v=>v.slice(5)==='01'?v.slice(0,4):''}},
+    yAxis:{name:'certificados'},
+    tooltip:{valueFormatter:v=>v==null?'sin dato':f0(v)},
+    series:[
+      line('Homicidios por mes (certificado)',h,c3,{symbol:'none',lineStyle:{width:2,color:c3,opacity:.85},areaStyle:{color:c3,opacity:.10},
+        markArea:fp>=0?{silent:true,itemStyle:{color:soft,opacity:.12},label:{show:true,color:soft,fontSize:10,position:'insideTop',formatter:'meses\nincompletos'},data:[[{xAxis:L[fp]},{xAxis:L[L.length-1]}]]}:undefined}),
+      line('Promedio móvil de 12 meses',ma,brand,{symbol:'none',lineStyle:{width:3,color:brand},connectNulls:true})
+    ]
+  });
+  const prom=(a,b)=>{let s=0,n=0;L.forEach((lab,i)=>{const y=+lab.slice(0,4);if(y>=a&&y<=b){s+=h[i];n++;}});return n?s/n:null;};
+  const p17=prom(2017,2017), p25=prom(2025,2025), p26=prom(2026,2026);
+  const corte=(HM.meta&&HM.meta.corte_datos)||'';
+  if(p17&&p25) $('homMensualNote').innerHTML=`El certificado marcó en promedio <b>${f0(Math.round(p17))}</b> homicidios por mes en 2017 y <b>${f0(Math.round(p25))}</b> en 2025: una tendencia claramente al alza, en la misma dirección que el conteo oficial del CEIC-INEI (de 7.8 a 10.7 por 100 mil).${p26?` En 2026, con datos parciales, va en torno a <b>${f0(Math.round(p26))}</b> por mes.`:''} <br><br>Datos hasta <b>${corte}</b>: los últimos meses (franja sombreada) están incompletos por el rezago de registro, así que esa caída no es real. Recordatorio: son certificados, un <b>piso</b> que subcuenta homicidios, no la cifra oficial.`;
+}
+
+// ---- pronóstico de la tasa (proyección simple sobre CEIC-INEI) ----
+function renderPron(){
+  if(!PR) return;
+  const brand=css('--brand'), amber=css('--c2'), green=css('--c3'), soft=css('--ink-soft');
+  const hy=PR.historico.anios, ht=PR.historico.tasa;
+  const allX=hy.concat([2026,2027]);
+  const t25=ht[hy.indexOf(2025)];
+  const pr=PR.proyeccion, nc=PR.nowcast;
+  const sHist=allX.map(y=> y<=2025 ? ht[hy.indexOf(y)] : null);
+  const sLine=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa:null));
+  const sPts =allX.map(y=> (y>=2026 && pr[String(y)])?pr[String(y)].tasa:null);
+  const lo=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa_lo:null));
+  const hi=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa_hi:null));
+  const lblA={show:true,position:'top',color:amber,fontWeight:700,fontSize:13,formatter:o=>o.value==null?'':(+o.value).toFixed(1)};
+  const idx25=allX.indexOf(2025);
+  const series=[
+    ...banda(lo,hi,amber),
+    line('Tasa oficial (CEIC-INEI)',sHist,brand,{symbolSize:7,
+      markLine:{silent:true,symbol:'none',lineStyle:{color:soft,type:'dotted',width:1.4},
+        label:{show:true,formatter:'proyección →',color:soft,fontSize:11,position:'insideEndTop'},data:[{xAxis:idx25}]}}),
+    line('Si sigue la tendencia (2026–2027)',sLine,amber,{symbol:'none',connectNulls:true,lineStyle:{width:3,color:amber,type:'dashed'},z:3}),
+    {name:'_pts',type:'line',data:sPts,symbol:'circle',symbolSize:11,itemStyle:{color:amber},lineStyle:{opacity:0},label:lblA,z:6,tooltip:{show:false}}
+  ];
+  if(nc) series.push(line('Nowcast 2026 (año corrido SINADEF)',allX.map(y=> y===2026?nc.tasa:null),green,
+    {symbol:'diamond',symbolSize:16,lineStyle:{width:0},z:6,
+     label:{show:true,position:'bottom',color:green,fontWeight:700,fontSize:13,formatter:o=>o.value==null?'':(+o.value).toFixed(1)}}));
+  draw('ch_hom_pron',{xAxis:{data:allX},yAxis:{max:13},series});
+  const tiles=[
+    ['Acumulado 2017–2025', f0(PR.acumulado_2017_2025), 'homicidios contados (CEIC)'],
+    ['Nowcast 2026', nc?f1(nc.tasa):'—', 'año corrido · por 100 mil'],
+    ['Si sigue la tendencia', f1(pr['2027'].tasa)+' <small>en 2027</small>', 'por 100 mil hab.']
+  ];
+  $('pronStats').innerHTML=tiles.map(t=>`<div class="kpi"><div class="lab">${t[0]}</div><div class="val">${t[1]}</div><div class="sub">${t[2]}</div></div>`).join('');
+  const meses=['','enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const ncTxt = nc ? `Pero el <b>año corrido</b> del certificado (SINADEF, enero–${meses[nc.mes_corte]}) va a <b>${(nc.ratio*100).toFixed(0)}%</b> del nivel de 2025: eso apunta más bien a una tasa cercana a <b>${f1(nc.tasa)}</b>, es decir 2026 <b>pareja</b> con 2025.` : '';
+  $('pronNote').innerHTML=`<b>Dos lecturas, con supuestos distintos.</b> Si se mantiene la tendencia 2021–2025 (cerca de +${f1(PR.meta.pendiente_tasa_anual)} al año), 2026 subiría a <b>${f1(pr['2026'].tasa)}</b> y 2027 a <b>${f1(pr['2027'].tasa)}</b>. ${ncTxt} <br><br>No se puede saber cuál acertará hasta que el CEIC-INEI publique 2026; lo mostramos para dimensionar el rango, <b>no es una predicción oficial</b>. En acumulado, de <b>${f0(PR.acumulado_2017_2025)}</b> homicidios (2017–2025) se pasaría a entre <b>${f0(nc?nc.acumulado:pr['2026'].acumulado)}</b> y <b>${f0(pr['2026'].acumulado)}</b> al cerrar 2026.`;
+}
+
+function csvHom(){
+  if(!D) return [];
+  const rows=[['anio','ceic_tasa','ceic_n','oms_v','oms_lo','oms_hi','sinadef_casilla_tasa','sinadef_casilla_n','cie10_tasa','cie10_n']];
+  D.peru.forEach(p=>{const h=p.homicidio;rows.push([p.anio,h.ceic_tasa,h.ceic_n,h.oms&&h.oms.v,h.oms&&h.oms.lo,h.oms&&h.oms.hi,h.sinadef_campo_tasa,h.sinadef_campo_n,h.sinadef_cie_tasa,h.sinadef_cie_n]);});
+  return rows;
+}
+
+// ---- interacciones ----
+document.addEventListener('click',e=>{
+  const g=e.target.closest('.leg button');
+  if(g){ const id=g.parentNode.id.slice(4), on=g.getAttribute('aria-pressed')!=='true';
+    g.setAttribute('aria-pressed',on?'true':'false');
+    charts[id].dispatchAction({type:on?'legendSelect':'legendUnSelect',name:legNames[id][+g.dataset.i]}); return; }
+  const b=e.target.closest('button[data-csv]'); if(!b||!D) return;
+  const rows=csvHom();
+  const txt='﻿'+rows.map(r=>r.map(v=>v==null?'':v).join(',')).join('\n');
+  const u=URL.createObjectURL(new Blob([txt],{type:'text/csv;charset=utf-8'}));
+  const l=document.createElement('a'); l.href=u; l.download='homicidios_peru.csv'; l.click(); URL.revokeObjectURL(u);
+});
+$('themeBtn').addEventListener('click',()=>{
+  const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+  document.documentElement.setAttribute('data-theme',n); try{localStorage.setItem(THEME_KEY,n);}catch(e){}
+  render(); renderMensual(); renderPron();
+});
+(function(){
+  const d=$('drawer'), sc=$('scrim'), btn=$('menuBtn');
+  const setOpen=v=>{ d.classList.toggle('open',v); sc.classList.toggle('open',v); d.inert=!v;
+    btn.setAttribute('aria-expanded',v?'true':'false'); if(v){const a=d.querySelector('a'); if(a) a.focus({preventScroll:true});} };
+  btn.addEventListener('click',()=>setOpen(!d.classList.contains('open')));
+  sc.addEventListener('click',()=>setOpen(false));
+  d.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
+  addEventListener('keydown',e=>{ if(e.key==='Escape'&&d.classList.contains('open')){ setOpen(false); btn.focus(); } });
+})();
+addEventListener('resize',()=>{ Object.values(charts).forEach(c=>c.resize()); });
+fetch('data/processed/contraste_violentas.json').then(r=>r.json()).then(d=>{D=d;render();}).catch(()=>{if($('homNote'))$('homNote').textContent='No se pudieron cargar los datos.';});
+fetch('data/processed/homicidios_mensual.json').then(r=>r.json()).then(d=>{HM=d;renderMensual();}).catch(()=>{});
+fetch('data/processed/homicidios_pronostico.json').then(r=>r.json()).then(d=>{PR=d;renderPron();}).catch(()=>{});
+</script>
+</body>
+</html>
