@@ -701,23 +701,26 @@ function renderMensual(){
   if(!HM) return;
   const c3=css('--c3'), brand=css('--brand'), soft=css('--ink-soft');
   const L=HM.labels, h=HM.homicidio;
-  // promedio móvil centrado de 12 meses
-  const ma=L.map((_,i)=>{ if(i<6||i>L.length-7) return null; let s=0; for(let k=i-6;k<i+6;k++) s+=h[k]; return +(s/12).toFixed(1); });
   const prov=new Set(HM.meta&&HM.meta.provisionales||[]);
   const fp=L.findIndex(x=>prov.has(x));
+  // promedio móvil acumulado de 12 meses, hasta el último mes razonablemente completo
+  const lastC=(fp>=0?fp:L.length)-1;
+  const ma=L.map((_,i)=>{ if(i<11||i>lastC) return null; let s=0; for(let k=i-11;k<=i;k++) s+=h[k]; return +(s/12).toFixed(1); });
   draw('ch_hom_mensual',{
     xAxis:{data:L,axisLabel:{color:soft,hideOverlap:true,formatter:v=>v.slice(5)==='01'?v.slice(0,4):''}},
     yAxis:{name:'certificados'},
     tooltip:{valueFormatter:v=>v==null?'sin dato':f0(v)},
     series:[
-      line('Homicidios por mes (certificado)',h,c3,{symbol:'none',lineStyle:{width:1.4,color:c3,opacity:.55},areaStyle:{color:c3,opacity:.08},
+      line('Homicidios por mes (certificado)',h,c3,{symbol:'none',lineStyle:{width:2,color:c3,opacity:.85},areaStyle:{color:c3,opacity:.10},
         markArea:fp>=0?{silent:true,itemStyle:{color:soft,opacity:.12},label:{show:true,color:soft,fontSize:10,position:'insideTop',formatter:'meses\nincompletos'},data:[[{xAxis:L[fp]},{xAxis:L[L.length-1]}]]}:undefined}),
       line('Promedio móvil de 12 meses',ma,brand,{symbol:'none',lineStyle:{width:3,color:brand},connectNulls:true})
     ]
   });
   const prom=(a,b)=>{let s=0,n=0;L.forEach((lab,i)=>{const y=+lab.slice(0,4);if(y>=a&&y<=b){s+=h[i];n++;}});return n?s/n:null;};
   const p17=prom(2017,2017), p25=prom(2025,2025);
-  if(p17&&p25) $('homMensualNote').innerHTML=`El certificado marcó en promedio <b>${f0(Math.round(p17))}</b> homicidios por mes en 2017 y <b>${f0(Math.round(p25))}</b> en 2025: una tendencia claramente al alza, en la misma dirección que el conteo oficial del CEIC-INEI (de 7.8 a 10.7 por 100 mil). Recordatorio: son certificados, un <b>piso</b> que subcuenta homicidios, no la cifra oficial.`;
+  const p26=prom(2026,2026);
+  const corte=(HM.meta&&HM.meta.corte_datos)||'';
+  if(p17&&p25) $('homMensualNote').innerHTML=`El certificado marcó en promedio <b>${f0(Math.round(p17))}</b> homicidios por mes en 2017 y <b>${f0(Math.round(p25))}</b> en 2025: una tendencia claramente al alza, en la misma dirección que el conteo oficial del CEIC-INEI (de 7.8 a 10.7 por 100 mil).${p26?` En 2026, con datos parciales, va en torno a <b>${f0(Math.round(p26))}</b> por mes.`:''} <br><br>Datos hasta <b>${corte}</b>: los últimos meses (franja sombreada) están incompletos por el rezago de registro, así que esa caída no es real. Recordatorio: son certificados, un <b>piso</b> que subcuenta homicidios, no la cifra oficial.`;
 }
 
 function render(){
