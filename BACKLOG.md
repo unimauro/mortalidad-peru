@@ -1,5 +1,25 @@
 # Backlog — Observatorio de Mortalidad del Perú
 
+## Homicidios: tendencia mensual + contexto INEI + preservación (9-dic-2026)
+
+Hecho:
+- Curva mensual de homicidios por casilla SINADEF (piso/proxy) con promedio móvil de 12 meses
+  y marca de meses incompletos. Fuente: `data/processed/homicidios_mensual.json` (117 meses,
+  2017-01 → 2026-09; últimos 3 provisionales). Generada por `pipeline/procesar.py` (automático).
+- Recuadro sobre la remoción del jefe del INEI (Gaspar Morán, 8-dic-2026) y la disputa de la
+  tasa 2025 (10.7 vs ~7); cifra oficial marcada como estimación (E/). Serie anual CEIC ya en 10.7.
+- Archivo de preservación `data/snapshots/`: microdata SINADEF congelada (corte 23-sep-2026,
+  71 MB .gz) + informe CEIC-INEI (PDF) con SHA-256 y MANIFIESTO.json.
+- Resumen en audio por página con voz Emilia (IA): `assets/audio/resumen-portada.mp3` (90 s) y
+  `resumen-suicidios-homicidios.mp3` (121 s). Guiones en scratchpad de la sesión.
+
+Pendiente:
+- [ ] Espejo externo del snapshot (VPS Hostinger y/o Internet Archive): el .gz de 71 MB bloatea
+      el repo de Pages; evaluar Git LFS o sacarlo a almacenamiento aparte.
+- [ ] Congelar los libros históricos del INEI (Lib1532, Lib1731, Lib1869) listados en el manifiesto.
+- [ ] Transcribir la tabla trimestral 2024-2025 del informe CEIC (hoy es imagen, fuente SIDPOL).
+- [ ] Probar los reproductores de audio y el gráfico mensual en teléfono real.
+
 ## Verificación suicidios / homicidios (`suicidios-homicidios.html`)
 
 Hecho (20-nov-2026): página publicada; contraste con OMS (GHE 2021 vs GHE 2023), Banco Mundial,
