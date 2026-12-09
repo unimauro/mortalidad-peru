@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "generado": "2026-12-09",
+  "fuente_base": "CEIC-INEI (tasa y conteo oficial) + SINADEF (año corrido)",
+  "metodo_tendencia": "Proyección lineal de la tasa/conteo CEIC-INEI 2021-2025. Banda = ±1 EE.",
+  "metodo_nowcast": "Ratio SINADEF de año corrido (meses completos) 2026 vs 2025, aplicado a la cifra oficial 2025.",
+  "advertencia": "Ninguno es pronóstico oficial; suponen que lo observado se mantiene.",
+  "pendiente_tasa_anual": 0.57
+ },
+ "historico": {
+  "anios": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "tasa": [
+   7.8,
+   7.6,
+   7.4,
+   5.8,
+   8.6,
+   8.6,
+   9.3,
+   10.1,
+   10.7
+  ],
+  "conteo": [
+   2487,
+   2452,
+   2385,
+   1903,
+   2853,
+   2879,
+   3126,
+   3426,
+   3675
+  ],
+  "acumulado": [
+   2487,
+   4939,
+   7324,
+   9227,
+   12080,
+   14959,
+   18085,
+   21511,
+   25186
+  ]
+ },
+ "proyeccion": {
+  "2026": {
+   "tasa": 11.2,
+   "tasa_lo": 10.9,
+   "tasa_hi": 11.4,
+   "conteo": 3849,
+   "acumulado": 29035
+  },
+  "2027": {
+   "tasa": 11.7,
+   "tasa_lo": 11.5,
+   "tasa_hi": 12.0,
+   "conteo": 4068,
+   "acumulado": 33103
+  }
+ },
+ "nowcast": {
+  "mes_corte": 6,
+  "ratio": 0.969,
+  "sinadef_2025_ytd": 1118,
+  "sinadef_2026_ytd": 1083,
+  "tasa": 10.4,
+  "conteo": 3560,
+  "acumulado": 28746,
+  "nota": "Año corrido enero-mes 6: SINADEF 2026 va a 0.97 del nivel de 2025 (solo meses completos). Aplicado a la cifra oficial 2025."
+ },
+ "acumulado_2017_2025": 25186
+}

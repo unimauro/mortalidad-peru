@@ -420,6 +420,15 @@
       <p>El punto en disputa es la tasa de 2025: el INEI la estimó en <b>10.7 por cada 100 mil habitantes</b>, mientras la propuesta policial rondaba <b>7</b>. El propio <a href="https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf" target="_blank" rel="noopener">informe técnico del CEIC-INEI</a> marca la cifra de 2025 como <b>estimación (E/) sujeta a actualización</b>. La serie que cita Morán sube de 8.6 (2021) a 9.3 (2023), 10.1 (2024) y 10.7 (2025).</p>
       <p class="hint">Reportamos la controversia; 10.7 es el valor publicado oficialmente (informe de enero de 2026, conservado en el <a href="data/snapshots/MANIFIESTO.json">archivo de preservación</a> de este observatorio). La curva mensual de arriba, que proviene de un registro distinto —el certificado de defunción—, también sube en el mismo periodo. Fuentes: <a href="https://larepublica.pe/politica/2026/12/08/gaspar-moran-tras-ser-removido-del-inei-la-pnp-no-quiere-reconocer-una-tasa-de-107-homicidios-diarios-hnews-372872" target="_blank" rel="noopener">La República</a>, <a href="https://www.latercera.com/mundo/noticia/destituido-jefe-del-instituto-nacional-de-estadistica-de-peru-denuncia-supuestos-intentos-para-modificar-las-cifras-de-homicidios/" target="_blank" rel="noopener">La Tercera</a>, <a href="https://altavoz.pe/politica/exjefe-del-inei-denuncia-que-general-oscar-arriola-le-pidio-maquillar-las-cifras-de-homicidios-en-la-estadistica-oficial/" target="_blank" rel="noopener">Altavoz</a>.</p>
     </div>
+    <div class="card">
+      <div class="eyebrow">Hacia dónde va · dos lecturas</div>
+      <h3>¿Seguirá subiendo en 2026?</h3>
+      <p class="hint">Dos formas de estimarlo, ninguna oficial: la <b>tendencia</b> lineal 2021–2025 (línea punteada, con franja de ±1 error estándar) y el <b>nowcast de año corrido</b> (rombo), que compara cuánto llevamos de 2026 frente al mismo tramo de 2025 con el certificado SINADEF.</p>
+      <div class="chart tall" id="ch_hom_pron"></div>
+      <div id="pronStats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px"></div>
+      <div class="note" id="pronNote" style="margin-top:12px"></div>
+      <div class="cfoot"><span>Proyección sobre CEIC-INEI</span><a href="data/processed/homicidios_pronostico.json">Descargar datos (JSON)</a></div>
+    </div>
   </div>
 </section>
 
@@ -639,7 +648,7 @@ const $=id=>document.getElementById(id);
 const f1=v=>v==null?'—':Number(v).toLocaleString('es-PE',{minimumFractionDigits:1,maximumFractionDigits:1});
 const f0=v=>v==null?'—':Number(v).toLocaleString('es-PE');
 const FONT='Inter, system-ui, sans-serif';
-const charts={}, legNames={}; let D=null, HM=null, ANIM=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const charts={}, legNames={}; let D=null, HM=null, PR=null, ANIM=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function base(){
   const ink=css('--ink'),soft=css('--ink-soft'),line=css('--line');
@@ -721,6 +730,36 @@ function renderMensual(){
   const p26=prom(2026,2026);
   const corte=(HM.meta&&HM.meta.corte_datos)||'';
   if(p17&&p25) $('homMensualNote').innerHTML=`El certificado marcó en promedio <b>${f0(Math.round(p17))}</b> homicidios por mes en 2017 y <b>${f0(Math.round(p25))}</b> en 2025: una tendencia claramente al alza, en la misma dirección que el conteo oficial del CEIC-INEI (de 7.8 a 10.7 por 100 mil).${p26?` En 2026, con datos parciales, va en torno a <b>${f0(Math.round(p26))}</b> por mes.`:''} <br><br>Datos hasta <b>${corte}</b>: los últimos meses (franja sombreada) están incompletos por el rezago de registro, así que esa caída no es real. Recordatorio: son certificados, un <b>piso</b> que subcuenta homicidios, no la cifra oficial.`;
+}
+
+// ---- pronóstico de la tasa y muertes acumuladas (proyección simple sobre CEIC-INEI) ----
+function renderPron(){
+  if(!PR) return;
+  const brand=css('--brand'), c1=css('--c1'), c3=css('--c3');
+  const hy=PR.historico.anios, ht=PR.historico.tasa;
+  const allX=hy.concat([2026,2027]);
+  const t25=ht[hy.indexOf(2025)];
+  const sHist=allX.map(y=> y<=2025 ? ht[hy.indexOf(y)] : null);
+  const pr=PR.proyeccion, nc=PR.nowcast;
+  const sProj=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa:null));
+  const lo=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa_lo:null));
+  const hi=allX.map(y=> y===2025?t25 : (pr[String(y)]?pr[String(y)].tasa_hi:null));
+  const series=[
+    ...banda(lo,hi,c1),
+    line('Tasa oficial (CEIC-INEI)',sHist,brand),
+    line('Si sigue la tendencia',sProj,c1,{lineStyle:{width:2.5,color:c1,type:'dashed'},connectNulls:true})
+  ];
+  if(nc) series.push(line('Nowcast 2026 (año corrido SINADEF)',allX.map(y=> y===2026?nc.tasa:null),c3,
+    {symbolSize:13,symbol:'diamond',lineStyle:{width:0}}));
+  draw('ch_hom_pron',{xAxis:{data:allX},series});
+  const tiles=[
+    ['Acumulado 2017–2025', f0(PR.acumulado_2017_2025), 'homicidios contados (CEIC)'],
+    ['Nowcast 2026', nc?f1(nc.tasa):'—', 'año corrido · por 100 mil'],
+    ['Si sigue la tendencia', f1(pr['2027'].tasa)+' <small>en 2027</small>', 'por 100 mil hab.']
+  ];
+  $('pronStats').innerHTML=tiles.map(t=>`<div class="kpi"><div class="lab">${t[0]}</div><div class="val">${t[1]}</div><div class="sub">${t[2]}</div></div>`).join('');
+  const ncTxt = nc ? `Pero el <b>año corrido</b> del certificado (SINADEF, enero–${['','enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][nc.mes_corte]}) va a <b>${(nc.ratio*100).toFixed(0)}%</b> del nivel de 2025: eso apunta más bien a una tasa cercana a <b>${f1(nc.tasa)}</b>, es decir 2026 <b>pareja</b> con 2025.` : '';
+  $('pronNote').innerHTML=`<b>Dos lecturas, con supuestos distintos.</b> Si se mantiene la tendencia 2021–2025 (cerca de +${f1(PR.meta.pendiente_tasa_anual)} al año), 2026 subiría a <b>${f1(pr['2026'].tasa)}</b> y 2027 a <b>${f1(pr['2027'].tasa)}</b>. ${ncTxt} <br><br>No se puede saber cuál acertará hasta que el CEIC-INEI publique 2026; lo mostramos para dimensionar el rango, <b>no es una predicción oficial</b>. En acumulado, de <b>${f0(PR.acumulado_2017_2025)}</b> homicidios (2017–2025) se pasaría a entre <b>${f0(nc?nc.acumulado:pr['2026'].acumulado)}</b> y <b>${f0(pr['2026'].acumulado)}</b> al cerrar 2026.`;
 }
 
 function render(){
@@ -1003,7 +1042,7 @@ document.addEventListener('click',e=>{
 $('themeBtn').addEventListener('click',()=>{
   const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
   document.documentElement.setAttribute('data-theme',n); try{localStorage.setItem(THEME_KEY,n);}catch(e){}
-  if(D){render();calidad();} renderMensual();
+  if(D){render();calidad();} renderMensual(); renderPron();
 });
 
 // ---- menú lateral (mismo patrón que la portada) ----
@@ -1028,6 +1067,7 @@ fetch('data/processed/contraste_violentas.json').then(r=>r.json()).then(d=>{D=d;
     if(document.fonts&&document.fonts.ready) document.fonts.ready.then(recolocar);})
   .catch(()=>{$('resumen').textContent='No se pudieron cargar los datos.';});
 fetch('data/processed/homicidios_mensual.json').then(r=>r.json()).then(d=>{HM=d;renderMensual();}).catch(()=>{});
+fetch('data/processed/homicidios_pronostico.json').then(r=>r.json()).then(d=>{PR=d;renderPron();}).catch(()=>{});
 </script>
 </body>
 </html>

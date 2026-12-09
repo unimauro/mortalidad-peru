@@ -43,6 +43,10 @@ jobs:
         continue-on-error: true   # si la API de la OMS falla, se conserva el JSON anterior
         run: python pipeline/contraste_violentas.py
 
+      - name: Pronóstico de homicidios (tendencia + nowcast año corrido)
+        continue-on-error: true
+        run: python pipeline/pronostico.py
+
       - name: Generar imágenes (OG + favicons)
         continue-on-error: true   # sin tipografías se conservan las imágenes anteriores
         run: |
