@@ -277,10 +277,10 @@
       <a href="#mapa">El mapa</a>
       <a href="#suicidios">Suicidios</a>
       <a href="#homicidios">Homicidios</a>
+      <a href="#homicidios-mes">Mes a mes</a>
+      <a href="#inei">Cifra del INEI</a>
+      <a href="#pronostico">Pronóstico</a>
       <a href="#comparacion">Comparación</a>
-      <a href="#latam">América Latina</a>
-      <a href="#calidad">Calidad del dato</a>
-      <a href="#registro">Registro</a>
       <a href="#fuentes">Fuentes</a>
     </nav>
     <div class="top-act">
@@ -297,7 +297,10 @@
   <nav class="dnav" aria-label="Secciones de la página">
     <a href="#mapa">El mapa viral, verificado</a>
     <a href="#suicidios">Suicidios en el Perú</a>
-    <a href="#homicidios">Homicidios en el Perú</a>
+    <a href="#homicidios">Homicidios: el conteo oficial</a>
+    <a href="#homicidios-mes">Homicidios mes a mes</a>
+    <a href="#inei">La cifra del INEI, en disputa</a>
+    <a href="#pronostico">Pronóstico 2026–2027</a>
     <a href="#comparacion">Suicidios frente a homicidios</a>
     <a href="#latam">América Latina, país por país</a>
     <a href="#calidad">Calidad del dato</a>
@@ -406,6 +409,16 @@
       <div class="note" id="homNote" style="margin-top:12px"></div>
       <div class="cfoot"><span>CEIC-INEI · OMS (GHO) · SINADEF</span><button data-csv="peru">Descargar CSV</button></div>
     </div>
+  </div>
+</section>
+
+<section class="blk" id="homicidios-mes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Perú · tendencia mensual</div>
+      <h2>Homicidios mes a mes</h2>
+      <p>El conteo oficial del CEIC-INEI es anual. Para leer la tendencia dentro del año usamos el certificado de defunción: un piso que subcuenta, pero que se mueve en la misma dirección.</p>
+    </div>
     <div class="card">
       <h3>Homicidios mes a mes, según el certificado de defunción</h3>
       <p class="hint">Certificados de SINADEF con la casilla «homicidio», por mes. Es un <b>piso</b>: subcuenta frente al conteo oficial del CEIC-INEI y los últimos meses están incompletos por el rezago de registro (franja sombreada). Sirve para leer la <b>tendencia</b>, no el nivel exacto.</p>
@@ -413,17 +426,34 @@
       <div class="note" id="homMensualNote" style="margin-top:12px"></div>
       <div class="cfoot"><span>SINADEF (MINSA), casilla de muerte violenta</span><a href="data/processed/homicidios_mensual.json">Descargar datos (JSON)</a></div>
     </div>
+  </div>
+</section>
+
+<section class="blk" id="inei">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Diciembre de 2026 · actualidad</div>
+      <h2>La cifra del INEI, en disputa</h2>
+      <p>Mientras la tasa oficial sube, el jefe del INEI fue removido en medio de una controversia sobre cómo se mide.</p>
+    </div>
     <div class="card" style="border-left:4px solid var(--brand)">
-      <div class="eyebrow">Diciembre de 2026 · la cifra oficial, en disputa</div>
       <h3>Quisieron bajar la tasa de homicidios, y salió el jefe del INEI</h3>
       <p>El 8 de diciembre de 2026, <b>Gaspar Morán</b> dejó la jefatura del INEI y denunció que la Presidencia del Consejo de Ministros (PCM) presionó su salida, y que el entonces comandante general de la PNP, <b>Óscar Arriola</b>, le pidió modificar a la baja la estadística oficial de homicidios.</p>
       <p>El punto en disputa es la tasa de 2025: el INEI la estimó en <b>10.7 por cada 100 mil habitantes</b>, mientras la propuesta policial rondaba <b>7</b>. El propio <a href="https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf" target="_blank" rel="noopener">informe técnico del CEIC-INEI</a> marca la cifra de 2025 como <b>estimación (E/) sujeta a actualización</b>. La serie que cita Morán sube de 8.6 (2021) a 9.3 (2023), 10.1 (2024) y 10.7 (2025).</p>
       <p class="hint">Reportamos la controversia; 10.7 es el valor publicado oficialmente (informe de enero de 2026, conservado en el <a href="data/snapshots/MANIFIESTO.json">archivo de preservación</a> de este observatorio). La curva mensual de arriba, que proviene de un registro distinto —el certificado de defunción—, también sube en el mismo periodo. Fuentes: <a href="https://larepublica.pe/politica/2026/12/08/gaspar-moran-tras-ser-removido-del-inei-la-pnp-no-quiere-reconocer-una-tasa-de-107-homicidios-diarios-hnews-372872" target="_blank" rel="noopener">La República</a>, <a href="https://www.latercera.com/mundo/noticia/destituido-jefe-del-instituto-nacional-de-estadistica-de-peru-denuncia-supuestos-intentos-para-modificar-las-cifras-de-homicidios/" target="_blank" rel="noopener">La Tercera</a>, <a href="https://altavoz.pe/politica/exjefe-del-inei-denuncia-que-general-oscar-arriola-le-pidio-maquillar-las-cifras-de-homicidios-en-la-estadistica-oficial/" target="_blank" rel="noopener">Altavoz</a>.</p>
     </div>
-    <div class="card">
+  </div>
+</section>
+
+<section class="blk" id="pronostico">
+  <div class="wrap">
+    <div class="sec-head">
       <div class="eyebrow">Hacia dónde va · dos lecturas</div>
-      <h3>¿Seguirá subiendo en 2026?</h3>
-      <p class="hint">Dos formas de estimarlo, ninguna oficial: la <b>tendencia</b> lineal 2021–2025 (línea punteada, con franja de ±1 error estándar) y el <b>nowcast de año corrido</b> (rombo), que compara cuánto llevamos de 2026 frente al mismo tramo de 2025 con el certificado SINADEF.</p>
+      <h2>¿Seguirá subiendo en 2026?</h2>
+      <p>Dos maneras de estimarlo, ninguna oficial, para dimensionar el rango hacia dónde va la tasa.</p>
+    </div>
+    <div class="card">
+      <p class="hint">La <b>tendencia</b> lineal 2021–2025 (línea punteada, con franja de ±1 error estándar) y el <b>nowcast de año corrido</b> (rombo), que compara cuánto llevamos de 2026 frente al mismo tramo de 2025 con el certificado SINADEF.</p>
       <div class="chart tall" id="ch_hom_pron"></div>
       <div id="pronStats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px"></div>
       <div class="note" id="pronNote" style="margin-top:12px"></div>
