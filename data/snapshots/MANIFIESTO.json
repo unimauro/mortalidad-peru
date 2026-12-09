@@ -1,0 +1,51 @@
+{
+  "titulo": "Archivo de preservación — Observatorio de Mortalidad del Perú",
+  "motivo": "Resguardo de la data oficial de homicidios y mortalidad ante el riesgo de alteración o retiro. El 8-dic-2026 el jefe del INEI, Gaspar Morán, fue removido y denunció presiones para rebajar la tasa de homicidios 2025 (10.7 por 100 mil) hacia una cifra cercana a 7. Se congela una copia fechada, con checksum, de cada fuente usada.",
+  "congelado": "2026-12-09",
+  "responsable": "Observatorio de Mortalidad del Perú — unimauro.github.io/mortalidad-peru",
+  "fuentes": [
+    {
+      "id": "sinadef_microdata",
+      "descripcion": "Microdata de defunciones SINADEF (MINSA): 1,578,149 certificados, incluye casilla MUERTE_VIOLENTA y mes de fallecimiento.",
+      "institucion": "Ministerio de Salud (MINSA) — Plataforma Nacional de Datos Abiertos",
+      "url": "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio",
+      "corte_datos": "2026-09-23",
+      "archivo_congelado": "SINADEF_corte-2026-09-23_congelado-2026-12-09.csv.gz",
+      "tamano_original_bytes": 647058205,
+      "sha256_csv_original": "0f55f2303dd2adff89f7ec347535b6fc6b2f6eb7eac8383140a0a555cc067aea",
+      "sha256_gz": "b30483632f5e9cd7e5c3e3e5b750893505bda8e62ed0c0208f1d58595be0a110"
+    },
+    {
+      "id": "ceic_inei_homicidios_2022_2025",
+      "descripcion": "Informe Técnico 'Evolución de la tasa de homicidios e indicadores de seguridad ciudadana, 2022-2025'. Contiene la tasa 2025 = 10.7 por 100 mil (marcada E/ = estimada, sujeta a actualización) que está en disputa.",
+      "institucion": "Comité Estadístico Interinstitucional de la Criminalidad (CEIC) — INEI",
+      "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/7648859-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025",
+      "url_pdf": "https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf",
+      "publicado": "2026-01-22",
+      "archivo_congelado": "pdf/CEIC-INEI_homicidios-2022-2025_informe-tecnico.pdf",
+      "sha256": "33d578fafc9b0b418ba348a23122180f7ff2e5c0688a6a7fc636f46917907c4a",
+      "serie_tasa_100k": {"2017": 7.8, "2018": 7.6, "2019": 7.4, "2020": 5.8, "2021": 8.6, "2022": 8.6, "2023": 9.3, "2024": 10.1, "2025": 10.7},
+      "serie_conteo": {"2017": 2487, "2018": 2452, "2019": 2385, "2020": 1903, "2021": 2853, "2022": 2879, "2023": 3126, "2024": 3426, "2025": 3675},
+      "nota": "El propio informe advierte que 2025 es una estimación (E/) sujeta a actualización al cerrar el ciclo de producción. La tabla trimestral 2024-2025 del informe proviene de SIDPOL (PNP) y está incrustada como imagen, sin capa numérica extraíble."
+    },
+    {
+      "id": "inei_libros_homicidios_historicos",
+      "descripcion": "Informes históricos 'Homicidios en el Perú, contándolos uno a uno' (pendientes de congelar; solo se registran las URLs).",
+      "institucion": "INEI",
+      "urls": [
+        "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1532/libro.pdf",
+        "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1731/libro.pdf",
+        "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1869/libro.pdf"
+      ],
+      "estado": "pendiente_de_congelar"
+    },
+    {
+      "id": "contraste_oms_bm",
+      "descripcion": "Series de contraste ya guardadas en data/raw/contraste: OMS Global Health Observatory (homicidios y suicidios) y Banco Mundial SH.STA.SUIC.P5.",
+      "instituciones": ["Organización Mundial de la Salud (OMS/WHO GHO)", "Banco Mundial"],
+      "archivos": ["../raw/contraste/VIOLENCE_HOMICIDERATE.json", "../raw/contraste/SDGSUICIDE.json", "../raw/contraste/WB_SH.STA.SUIC.P5.json"],
+      "estado": "en_repo"
+    }
+  ],
+  "verificacion": "Para comprobar integridad: shasum -a 256 -c comparando con los valores de este manifiesto. Para restaurar SINADEF: gunzip -k SINADEF_corte-2026-09-23_congelado-2026-12-09.csv.gz"
+}

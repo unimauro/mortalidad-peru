@@ -3,6 +3,11 @@ data/raw/
 *.csv
 !data/processed/*.csv
 
+# Snapshots de preservación: SÍ se versionan (copias fechadas con checksum).
+# El .gz queda por debajo del límite de 100 MB de GitHub.
+!data/snapshots/
+!data/snapshots/**
+
 # Python
 venv/
 __pycache__/

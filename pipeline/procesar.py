@@ -35,6 +35,10 @@ POB_FILE = os.path.join(ROOT, "pipeline", "config", "poblacion_inei.json")
 C_SEXO, C_EDAD, C_TEDAD = "SEXO", "EDAD", "TIEMPO_EDAD"
 C_DEP = "DEPARTAMENTO_DOMICILIO"
 C_ANIO, C_MES = "ANIO", "MES"
+C_VIOL = "MUERTE_VIOLENTA"
+# Mapeo de la casilla de muerte violenta del certificado (piso/proxy mensual)
+CASILLA_GRUPOS = {"HOMICIDIO": "homicidio", "SUICIDIO": "suicidio",
+                  "ACCIDENTE DE TRANSITO": "acc_transito"}
 C_CIE = ["CAUSA_A_CIEX", "CAUSA_B_CIEX", "CAUSA_C_CIEX",
          "CAUSA_D_CIEX", "CAUSA_E_CIEX", "CAUSA_F_CIEX"]
 
@@ -95,6 +99,7 @@ def main():
     cancer_sub_sexo = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))  # [anio][subtipo][sexo]
     mensual = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
     mensual_grupo = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))  # [anio][mes][grupo]
+    casilla_mensual = defaultdict(lambda: defaultdict(int))  # [grupo_casilla]['YYYY-MM'] -> conteo (MUERTE_VIOLENTA)
     causa_edad_sexo = defaultdict(lambda: defaultdict(lambda: defaultdict(lambda: defaultdict(int))))
     etiquetas = {}
     edad_desc = defaultdict(int)
@@ -141,6 +146,9 @@ def main():
                 mensual[anio][mm][sx] += 1
                 if g in MONTHLY_GROUPS:
                     mensual_grupo[anio][mm][g] += 1
+                gc = CASILLA_GRUPOS.get((row.get(C_VIOL) or "").strip().upper())
+                if gc:
+                    casilla_mensual[gc][f"{anio}-{mm}"] += 1
 
     anios = list(range(ANIO_MIN, ANIO_MAX + 1))
     anios_completos = [a for a in anios if a != ANIO_PARCIAL]
@@ -308,6 +316,27 @@ def main():
         json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(OUT, "metadata.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
+
+    # Serie mensual por casilla MUERTE_VIOLENTA (piso/proxy de tendencia; NO es el conteo oficial CEIC-INEI)
+    hm_labels = sorted({k for g in casilla_mensual for k in casilla_mensual[g]})
+    homicidios_mensual = {
+        "meta": {
+            "fuente": "SINADEF (MINSA) - Certificado de defunción, casilla MUERTE_VIOLENTA",
+            "url": "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio",
+            "corte_datos": f"{int(ult_mes):02d}/{ult_anio}",
+            "definicion": ("Conteo de certificados cuya casilla de muerte violenta = HOMICIDIO / SUICIDIO / "
+                           "ACCIDENTE DE TRANSITO. Es un PISO: subcuenta frente al conteo oficial CEIC-INEI "
+                           "(anual) y los ultimos meses estan incompletos por rezago de registro."),
+            "advertencia": "NO es el conteo oficial de homicidios. Sirve solo como proxy de tendencia mensual.",
+            "provisionales": hm_labels[-3:],
+        },
+        "labels": hm_labels,
+        "homicidio": [casilla_mensual["homicidio"].get(k, 0) for k in hm_labels],
+        "suicidio": [casilla_mensual["suicidio"].get(k, 0) for k in hm_labels],
+        "acc_transito": [casilla_mensual["acc_transito"].get(k, 0) for k in hm_labels],
+    }
+    with open(os.path.join(OUT, "homicidios_mensual.json"), "w", encoding="utf-8") as f:
+        json.dump(homicidios_mensual, f, ensure_ascii=False, indent=1)
 
     kb = os.path.getsize(os.path.join(OUT, "datos.json")) / 1024
     print(f"OK — {n_leidos:,} registros; {len(grupos)} grupos. datos.json = {kb:.0f} KB")

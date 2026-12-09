@@ -399,6 +399,20 @@
       <div class="note" id="homNote" style="margin-top:12px"></div>
       <div class="cfoot"><span>CEIC-INEI · OMS (GHO) · SINADEF</span><button data-csv="peru">Descargar CSV</button></div>
     </div>
+    <div class="card">
+      <h3>Homicidios mes a mes, según el certificado de defunción</h3>
+      <p class="hint">Certificados de SINADEF con la casilla «homicidio», por mes. Es un <b>piso</b>: subcuenta frente al conteo oficial del CEIC-INEI y los últimos meses están incompletos por el rezago de registro (franja sombreada). Sirve para leer la <b>tendencia</b>, no el nivel exacto.</p>
+      <div class="chart tall" id="ch_hom_mensual"></div>
+      <div class="note" id="homMensualNote" style="margin-top:12px"></div>
+      <div class="cfoot"><span>SINADEF (MINSA), casilla de muerte violenta</span><a href="data/processed/homicidios_mensual.json">Descargar datos (JSON)</a></div>
+    </div>
+    <div class="card" style="border-left:4px solid var(--brand)">
+      <div class="eyebrow">Diciembre de 2026 · la cifra oficial, en disputa</div>
+      <h3>Quisieron bajar la tasa de homicidios, y salió el jefe del INEI</h3>
+      <p>El 8 de diciembre de 2026, <b>Gaspar Morán</b> dejó la jefatura del INEI y denunció que la Presidencia del Consejo de Ministros (PCM) presionó su salida, y que el entonces comandante general de la PNP, <b>Óscar Arriola</b>, le pidió modificar a la baja la estadística oficial de homicidios.</p>
+      <p>El punto en disputa es la tasa de 2025: el INEI la estimó en <b>10.7 por cada 100 mil habitantes</b>, mientras la propuesta policial rondaba <b>7</b>. El propio <a href="https://cdn.www.gob.pe/uploads/document/file/9331973/7648859-informe-tecnico-evolucion-de-la-tasa-de-homicidios-e-indicadores-de-seguridad-ciudadana-2022-2025.pdf" target="_blank" rel="noopener">informe técnico del CEIC-INEI</a> marca la cifra de 2025 como <b>estimación (E/) sujeta a actualización</b>. La serie que cita Morán sube de 8.6 (2021) a 9.3 (2023), 10.1 (2024) y 10.7 (2025).</p>
+      <p class="hint">Reportamos la controversia; 10.7 es el valor publicado oficialmente (informe de enero de 2026, conservado en el <a href="data/snapshots/MANIFIESTO.json">archivo de preservación</a> de este observatorio). La curva mensual de arriba, que proviene de un registro distinto —el certificado de defunción—, también sube en el mismo periodo. Fuentes: <a href="https://larepublica.pe/politica/2026/12/08/gaspar-moran-tras-ser-removido-del-inei-la-pnp-no-quiere-reconocer-una-tasa-de-107-homicidios-diarios-hnews-372872" target="_blank" rel="noopener">La República</a>, <a href="https://www.latercera.com/mundo/noticia/destituido-jefe-del-instituto-nacional-de-estadistica-de-peru-denuncia-supuestos-intentos-para-modificar-las-cifras-de-homicidios/" target="_blank" rel="noopener">La Tercera</a>, <a href="https://altavoz.pe/politica/exjefe-del-inei-denuncia-que-general-oscar-arriola-le-pidio-maquillar-las-cifras-de-homicidios-en-la-estadistica-oficial/" target="_blank" rel="noopener">Altavoz</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -618,7 +632,7 @@ const $=id=>document.getElementById(id);
 const f1=v=>v==null?'—':Number(v).toLocaleString('es-PE',{minimumFractionDigits:1,maximumFractionDigits:1});
 const f0=v=>v==null?'—':Number(v).toLocaleString('es-PE');
 const FONT='Inter, system-ui, sans-serif';
-const charts={}, legNames={}; let D=null, ANIM=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const charts={}, legNames={}; let D=null, HM=null, ANIM=!matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function base(){
   const ink=css('--ink'),soft=css('--ink-soft'),line=css('--line');
@@ -674,6 +688,30 @@ const barra=(name,data,color,extra)=>Object.assign({name,type:'bar',data,itemSty
 // elementos gráficos superpuestos (etiquetas calculadas a mano para que no se encimen)
 const capa=(id,els)=>charts[id].setOption({graphic:{elements:els}});
 const rot=(x,y,text,fill,peso,size)=>({type:'text',silent:true,z:20,x,y,style:{text,fill,font:`${peso||500} ${size||11}px ${FONT}`,verticalAlign:'middle',textVerticalAlign:'middle'}});
+
+// ---- homicidios mes a mes (SINADEF, casilla) — piso/proxy de tendencia ----
+function renderMensual(){
+  if(!HM) return;
+  const c3=css('--c3'), brand=css('--brand'), soft=css('--ink-soft');
+  const L=HM.labels, h=HM.homicidio;
+  // promedio móvil centrado de 12 meses
+  const ma=L.map((_,i)=>{ if(i<6||i>L.length-7) return null; let s=0; for(let k=i-6;k<i+6;k++) s+=h[k]; return +(s/12).toFixed(1); });
+  const prov=new Set(HM.meta&&HM.meta.provisionales||[]);
+  const fp=L.findIndex(x=>prov.has(x));
+  draw('ch_hom_mensual',{
+    xAxis:{data:L,axisLabel:{color:soft,hideOverlap:true,formatter:v=>v.slice(5)==='01'?v.slice(0,4):''}},
+    yAxis:{name:'certificados'},
+    tooltip:{valueFormatter:v=>v==null?'sin dato':f0(v)},
+    series:[
+      line('Homicidios por mes (certificado)',h,c3,{symbol:'none',lineStyle:{width:1.4,color:c3,opacity:.55},areaStyle:{color:c3,opacity:.08},
+        markArea:fp>=0?{silent:true,itemStyle:{color:soft,opacity:.12},label:{show:true,color:soft,fontSize:10,position:'insideTop',formatter:'meses\nincompletos'},data:[[{xAxis:L[fp]},{xAxis:L[L.length-1]}]]}:undefined}),
+      line('Promedio móvil de 12 meses',ma,brand,{symbol:'none',lineStyle:{width:3,color:brand},connectNulls:true})
+    ]
+  });
+  const prom=(a,b)=>{let s=0,n=0;L.forEach((lab,i)=>{const y=+lab.slice(0,4);if(y>=a&&y<=b){s+=h[i];n++;}});return n?s/n:null;};
+  const p17=prom(2017,2017), p25=prom(2025,2025);
+  if(p17&&p25) $('homMensualNote').innerHTML=`El certificado marcó en promedio <b>${f0(Math.round(p17))}</b> homicidios por mes en 2017 y <b>${f0(Math.round(p25))}</b> en 2025: una tendencia claramente al alza, en la misma dirección que el conteo oficial del CEIC-INEI (de 7.8 a 10.7 por 100 mil). Recordatorio: son certificados, un <b>piso</b> que subcuenta homicidios, no la cifra oficial.`;
+}
 
 function render(){
   const P=D.peru, M=D.meta, yrs=P.map(p=>p.anio);
@@ -955,7 +993,7 @@ document.addEventListener('click',e=>{
 $('themeBtn').addEventListener('click',()=>{
   const n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
   document.documentElement.setAttribute('data-theme',n); try{localStorage.setItem(THEME_KEY,n);}catch(e){}
-  if(D){render();calidad();}
+  if(D){render();calidad();} renderMensual();
 });
 
 // ---- menú lateral (mismo patrón que la portada) ----
@@ -979,6 +1017,7 @@ addEventListener('resize',()=>{
 fetch('data/processed/contraste_violentas.json').then(r=>r.json()).then(d=>{D=d;render();calidad();
     if(document.fonts&&document.fonts.ready) document.fonts.ready.then(recolocar);})
   .catch(()=>{$('resumen').textContent='No se pudieron cargar los datos.';});
+fetch('data/processed/homicidios_mensual.json').then(r=>r.json()).then(d=>{HM=d;renderMensual();}).catch(()=>{});
 </script>
 </body>
 </html>
