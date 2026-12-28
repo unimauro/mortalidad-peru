@@ -26,13 +26,13 @@
 <meta property="og:title" content="Homicidios en el Perú: la tasa oficial y la cifra del INEI">
 <meta property="og:description" content="La tasa oficial subió a 10.7 por 100 mil en 2025. En diciembre de 2026 removieron al jefe del INEI en medio de una disputa sobre esa cifra. Tendencia mes a mes y pronóstico 2026–2027.">
 <meta property="og:url" content="https://unimauro.github.io/mortalidad-peru/homicidios.html">
-<meta property="og:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-suicidios.png">
+<meta property="og:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-homicidios.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Homicidios en el Perú: la tasa oficial y la cifra del INEI">
 <meta name="twitter:description" content="La tasa oficial subió a 10.7 por 100 mil en 2025. Removieron al jefe del INEI en medio de una disputa sobre esa cifra. Tendencia mes a mes y pronóstico 2026–2027.">
-<meta name="twitter:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-suicidios.png">
+<meta name="twitter:image" content="https://unimauro.github.io/mortalidad-peru/assets/og-homicidios.png">
 <!-- Favicon -->
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -314,7 +314,7 @@
     <div class="card">
       <p class="hint">La <b>tendencia</b> lineal 2021–2025 (línea ámbar punteada, con franja de ±1 error estándar) proyecta 2026 y 2027. El <b>nowcast de año corrido</b> (rombo verde) compara cuánto llevamos de 2026 frente al mismo tramo de 2025 con el certificado SINADEF. La línea de puntos marca dónde empieza la proyección.</p>
       <div class="chart tall" id="ch_hom_pron"></div>
-      <div id="pronStats" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px"></div>
+      <div id="pronStats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px"></div>
       <div class="note" id="pronNote" style="margin-top:12px"></div>
       <div class="cfoot"><span>Proyección sobre CEIC-INEI</span><a href="data/processed/homicidios_pronostico.json">Descargar datos (JSON)</a></div>
     </div>
@@ -449,7 +449,7 @@ function leyenda(id,series){
   legNames[id]=it.map(x=>x.name);
   const b=(series||[]).find(s=>s.name==='_hi');
   lg.innerHTML=it.map((x,i)=>`<button type="button" class="lg" aria-pressed="true" data-i="${i}" title="Mostrar u ocultar esta serie"><i class="sw ${x.tipo}" style="color:${x.color}"></i>${x.name}</button>`).join('')+
-    (b?`<span class="lg"><i class="sw band" style="color:${b.areaStyle.color}"></i>Intervalo de incertidumbre (OMS)</span>`:'');
+    (b?`<span class="lg"><i class="sw band" style="color:${b.areaStyle.color}"></i>${id==='ch_hom_pron'?'Franja de la tendencia (±1 error estándar)':'Intervalo de incertidumbre (OMS)'}</span>`:'');
   return legNames[id];
 }
 function draw(id,opt,conLeyenda){

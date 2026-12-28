@@ -13,6 +13,10 @@ Hecho:
 - Resumen en audio por página con voz Emilia (IA): `assets/audio/resumen-portada.mp3` (90 s) y
   `resumen-suicidios-homicidios.mp3` (121 s). Guiones en scratchpad de la sesión.
 
+- (28-dic-2026) `homicidios.html`: imagen propia para compartir (`pipeline/generar_og_homicidios.py`),
+  leyenda correcta en el pronóstico y cifras completas en celular. Las tres páginas se abrieron en
+  Chromium a 360 y 1280 px: sin errores ni desborde y con los tres audios cargando.
+
 Pendiente:
 - [ ] Espejo externo del snapshot (VPS Hostinger y/o Internet Archive): el .gz de 71 MB bloatea
       el repo de Pages; evaluar Git LFS o sacarlo a almacenamiento aparte.
