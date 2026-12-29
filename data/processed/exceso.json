@@ -1,0 +1,742 @@
+{
+ "meta": {
+  "generado": "2026-12-28",
+  "corte": "2026-12-27",
+  "inicio": "2026-11-16",
+  "dias": 42,
+  "anio_referencia": 2025,
+  "desde_28": "2026-11-30",
+  "costa": [
+   "ANCASH",
+   "CALLAO",
+   "ICA",
+   "LA LIBERTAD",
+   "LAMBAYEQUE",
+   "LIMA",
+   "PIURA",
+   "TUMBES"
+  ],
+  "fuente": "SINADEF (MINSA), datos abiertos"
+ },
+ "total": {
+  "nombre": "Todo el país",
+  "antes": 19339,
+  "ahora": 26882,
+  "dif": 7543,
+  "pct": 39.0
+ },
+ "zonas": [
+  {
+   "nombre": "Costa",
+   "antes": 11476,
+   "ahora": 18668,
+   "dif": 7192,
+   "pct": 62.67
+  },
+  {
+   "nombre": "Resto del país",
+   "antes": 7863,
+   "ahora": 8214,
+   "dif": 351,
+   "pct": 4.46
+  }
+ ],
+ "diario": {
+  "ultimos7": 747,
+  "antes": 470
+ },
+ "dengue": {
+  "ahora": 734,
+  "antes": 6,
+  "pct_de_la_diferencia": 9.7
+ },
+ "edades": [
+  {
+   "nombre": "Menos de 1 año",
+   "antes": 527,
+   "ahora": 527,
+   "dif": 0,
+   "pct": 0.0
+  },
+  {
+   "nombre": "1 a 14",
+   "antes": 295,
+   "ahora": 443,
+   "dif": 148,
+   "pct": 50.17
+  },
+  {
+   "nombre": "15 a 29",
+   "antes": 784,
+   "ahora": 1111,
+   "dif": 327,
+   "pct": 41.71
+  },
+  {
+   "nombre": "30 a 44",
+   "antes": 1305,
+   "ahora": 1699,
+   "dif": 394,
+   "pct": 30.19
+  },
+  {
+   "nombre": "45 a 59",
+   "antes": 2502,
+   "ahora": 3107,
+   "dif": 605,
+   "pct": 24.18
+  },
+  {
+   "nombre": "60 a 69",
+   "antes": 2742,
+   "ahora": 3560,
+   "dif": 818,
+   "pct": 29.83
+  },
+  {
+   "nombre": "70 a 79",
+   "antes": 3938,
+   "ahora": 5394,
+   "dif": 1456,
+   "pct": 36.97
+  },
+  {
+   "nombre": "80 a más",
+   "antes": 7246,
+   "ahora": 11041,
+   "dif": 3795,
+   "pct": 52.37
+  }
+ ],
+ "lugares": [
+  {
+   "nombre": "EESS",
+   "antes": 9238,
+   "ahora": 13912,
+   "dif": 4674,
+   "pct": 50.6
+  },
+  {
+   "nombre": "DOMICILIO",
+   "antes": 8794,
+   "ahora": 11532,
+   "dif": 2738,
+   "pct": 31.13
+  },
+  {
+   "nombre": "EN TRANSITO",
+   "antes": 284,
+   "ahora": 368,
+   "dif": 84,
+   "pct": 29.58
+  },
+  {
+   "nombre": "OTRO",
+   "antes": 447,
+   "ahora": 481,
+   "dif": 34,
+   "pct": 7.61
+  },
+  {
+   "nombre": "VIA PUBLICA",
+   "antes": 484,
+   "ahora": 514,
+   "dif": 30,
+   "pct": 6.2
+  },
+  {
+   "nombre": "CENTRO LABORAL",
+   "antes": 57,
+   "ahora": 53,
+   "dif": -4,
+   "pct": -7.02
+  },
+  {
+   "nombre": "IGNORADO",
+   "antes": 35,
+   "ahora": 22,
+   "dif": -13,
+   "pct": -37.14
+  }
+ ],
+ "causas": [
+  {
+   "nombre": "Causa no codificada",
+   "antes": 2807,
+   "ahora": 4267,
+   "dif": 1460,
+   "pct": 52.01
+  },
+  {
+   "nombre": "Influenza y neumonía",
+   "antes": 1475,
+   "ahora": 2923,
+   "dif": 1448,
+   "pct": 98.17
+  },
+  {
+   "nombre": "Enf. isquémicas del corazón",
+   "antes": 1102,
+   "ahora": 1866,
+   "dif": 764,
+   "pct": 69.33
+  },
+  {
+   "nombre": "Otras causas",
+   "antes": 2714,
+   "ahora": 3442,
+   "dif": 728,
+   "pct": 26.82
+  },
+  {
+   "nombre": "Otras infecciosas/parasitarias",
+   "antes": 500,
+   "ahora": 1208,
+   "dif": 708,
+   "pct": 141.6
+  },
+  {
+   "nombre": "Otras enf. respiratorias",
+   "antes": 1655,
+   "ahora": 2153,
+   "dif": 498,
+   "pct": 30.09
+  },
+  {
+   "nombre": "Diabetes mellitus",
+   "antes": 675,
+   "ahora": 1010,
+   "dif": 335,
+   "pct": 49.63
+  },
+  {
+   "nombre": "Enfermedades hipertensivas",
+   "antes": 1007,
+   "ahora": 1331,
+   "dif": 324,
+   "pct": 32.17
+  },
+  {
+   "nombre": "Tumores (cáncer)",
+   "antes": 3120,
+   "ahora": 3365,
+   "dif": 245,
+   "pct": 7.85
+  },
+  {
+   "nombre": "Otras enf. cardiovasculares",
+   "antes": 758,
+   "ahora": 993,
+   "dif": 235,
+   "pct": 31.0
+  },
+  {
+   "nombre": "Signos/síntomas mal definidos",
+   "antes": 745,
+   "ahora": 924,
+   "dif": 179,
+   "pct": 24.03
+  },
+  {
+   "nombre": "Enfermedad renal crónica",
+   "antes": 575,
+   "ahora": 750,
+   "dif": 175,
+   "pct": 30.43
+  },
+  {
+   "nombre": "Enf. crónicas del hígado",
+   "antes": 514,
+   "ahora": 681,
+   "dif": 167,
+   "pct": 32.49
+  },
+  {
+   "nombre": "Enf. cerebrovasculares",
+   "antes": 651,
+   "ahora": 812,
+   "dif": 161,
+   "pct": 24.73
+  },
+  {
+   "nombre": "Otros accidentes",
+   "antes": 15,
+   "ahora": 104,
+   "dif": 89,
+   "pct": 593.33
+  },
+  {
+   "nombre": "Enf. respiratorias crónicas (EPOC)",
+   "antes": 142,
+   "ahora": 200,
+   "dif": 58,
+   "pct": 40.85
+  },
+  {
+   "nombre": "Accidentes de tránsito",
+   "antes": 66,
+   "ahora": 102,
+   "dif": 36,
+   "pct": 54.55
+  },
+  {
+   "nombre": "COVID-19",
+   "antes": 1,
+   "ahora": 10,
+   "dif": 9,
+   "pct": 900.0
+  },
+  {
+   "nombre": "Causas maternas",
+   "antes": 6,
+   "ahora": 11,
+   "dif": 5,
+   "pct": 83.33
+  },
+  {
+   "nombre": "Intención no determinada",
+   "antes": 10,
+   "ahora": 14,
+   "dif": 4,
+   "pct": 40.0
+  },
+  {
+   "nombre": "Homicidios / agresiones",
+   "antes": 18,
+   "ahora": 20,
+   "dif": 2,
+   "pct": 11.11
+  },
+  {
+   "nombre": "Exposición al fuego/humo",
+   "antes": 2,
+   "ahora": 2,
+   "dif": 0,
+   "pct": 0.0
+  },
+  {
+   "nombre": "Tuberculosis",
+   "antes": 152,
+   "ahora": 152,
+   "dif": 0,
+   "pct": 0.0
+  },
+  {
+   "nombre": "Ahogamiento / sumersión",
+   "antes": 28,
+   "ahora": 27,
+   "dif": -1,
+   "pct": -3.57
+  },
+  {
+   "nombre": "Suicidios (autoinfligidas)",
+   "antes": 19,
+   "ahora": 16,
+   "dif": -3,
+   "pct": -15.79
+  },
+  {
+   "nombre": "Intoxicaciones accidentales",
+   "antes": 5,
+   "ahora": 2,
+   "dif": -3,
+   "pct": -60.0
+  },
+  {
+   "nombre": "Caídas",
+   "antes": 29,
+   "ahora": 16,
+   "dif": -13,
+   "pct": -44.83
+  },
+  {
+   "nombre": "VIH / sida",
+   "antes": 141,
+   "ahora": 115,
+   "dif": -26,
+   "pct": -18.44
+  },
+  {
+   "nombre": "Perinatales y congénitas",
+   "antes": 407,
+   "ahora": 366,
+   "dif": -41,
+   "pct": -10.07
+  }
+ ],
+ "departamentos": [
+  {
+   "nombre": "LIMA",
+   "antes": 4162,
+   "ahora": 6647,
+   "dif": 2485,
+   "pct": 59.71,
+   "costa": true
+  },
+  {
+   "nombre": "LA LIBERTAD",
+   "antes": 766,
+   "ahora": 1758,
+   "dif": 992,
+   "pct": 129.5,
+   "costa": true
+  },
+  {
+   "nombre": "LAMBAYEQUE",
+   "antes": 576,
+   "ahora": 1349,
+   "dif": 773,
+   "pct": 134.2,
+   "costa": true
+  },
+  {
+   "nombre": "PIURA",
+   "antes": 768,
+   "ahora": 1238,
+   "dif": 470,
+   "pct": 61.2,
+   "costa": true
+  },
+  {
+   "nombre": "ANCASH",
+   "antes": 524,
+   "ahora": 853,
+   "dif": 329,
+   "pct": 62.79,
+   "costa": true
+  },
+  {
+   "nombre": "CALLAO",
+   "antes": 425,
+   "ahora": 723,
+   "dif": 298,
+   "pct": 70.12,
+   "costa": true
+  },
+  {
+   "nombre": "ICA",
+   "antes": 398,
+   "ahora": 602,
+   "dif": 204,
+   "pct": 51.26,
+   "costa": true
+  },
+  {
+   "nombre": "TUMBES",
+   "antes": 92,
+   "ahora": 171,
+   "dif": 79,
+   "pct": 85.87,
+   "costa": true
+  },
+  {
+   "nombre": "CAJAMARCA",
+   "antes": 467,
+   "ahora": 518,
+   "dif": 51,
+   "pct": 10.92,
+   "costa": false
+  },
+  {
+   "nombre": "TACNA",
+   "antes": 126,
+   "ahora": 175,
+   "dif": 49,
+   "pct": 38.89,
+   "costa": false
+  },
+  {
+   "nombre": "JUNIN",
+   "antes": 523,
+   "ahora": 570,
+   "dif": 47,
+   "pct": 8.99,
+   "costa": false
+  },
+  {
+   "nombre": "AREQUIPA",
+   "antes": 616,
+   "ahora": 663,
+   "dif": 47,
+   "pct": 7.63,
+   "costa": false
+  },
+  {
+   "nombre": "HUANCAVELICA",
+   "antes": 141,
+   "ahora": 177,
+   "dif": 36,
+   "pct": 25.53,
+   "costa": false
+  },
+  {
+   "nombre": "HUANUCO",
+   "antes": 318,
+   "ahora": 346,
+   "dif": 28,
+   "pct": 8.81,
+   "costa": false
+  },
+  {
+   "nombre": "UCAYALI",
+   "antes": 216,
+   "ahora": 241,
+   "dif": 25,
+   "pct": 11.57,
+   "costa": false
+  },
+  {
+   "nombre": "MADRE DE DIOS",
+   "antes": 82,
+   "ahora": 107,
+   "dif": 25,
+   "pct": 30.49,
+   "costa": false
+  },
+  {
+   "nombre": "AYACUCHO",
+   "antes": 252,
+   "ahora": 266,
+   "dif": 14,
+   "pct": 5.56,
+   "costa": false
+  },
+  {
+   "nombre": "APURIMAC",
+   "antes": 170,
+   "ahora": 180,
+   "dif": 10,
+   "pct": 5.88,
+   "costa": false
+  },
+  {
+   "nombre": "PASCO",
+   "antes": 94,
+   "ahora": 104,
+   "dif": 10,
+   "pct": 10.64,
+   "costa": false
+  },
+  {
+   "nombre": "MOQUEGUA",
+   "antes": 69,
+   "ahora": 78,
+   "dif": 9,
+   "pct": 13.04,
+   "costa": false
+  },
+  {
+   "nombre": "CUSCO",
+   "antes": 557,
+   "ahora": 552,
+   "dif": -5,
+   "pct": -0.9,
+   "costa": false
+  },
+  {
+   "nombre": "PUNO",
+   "antes": 632,
+   "ahora": 611,
+   "dif": -21,
+   "pct": -3.32,
+   "costa": false
+  },
+  {
+   "nombre": "AMAZONAS",
+   "antes": 122,
+   "ahora": 90,
+   "dif": -32,
+   "pct": -26.23,
+   "costa": false
+  },
+  {
+   "nombre": "LORETO",
+   "antes": 430,
+   "ahora": 372,
+   "dif": -58,
+   "pct": -13.49,
+   "costa": false
+  },
+  {
+   "nombre": "SAN MARTIN",
+   "antes": 416,
+   "ahora": 331,
+   "dif": -85,
+   "pct": -20.43,
+   "costa": false
+  }
+ ],
+ "semanas": [
+  {
+   "fin": "2026-09-06",
+   "costa": 1924,
+   "resto": 1286,
+   "costa_antes": 2093,
+   "resto_antes": 1255
+  },
+  {
+   "fin": "2026-09-13",
+   "costa": 1903,
+   "resto": 1325,
+   "costa_antes": 2095,
+   "resto_antes": 1256
+  },
+  {
+   "fin": "2026-09-20",
+   "costa": 1849,
+   "resto": 1346,
+   "costa_antes": 1968,
+   "resto_antes": 1332
+  },
+  {
+   "fin": "2026-09-27",
+   "costa": 1888,
+   "resto": 1311,
+   "costa_antes": 2032,
+   "resto_antes": 1313
+  },
+  {
+   "fin": "2026-10-04",
+   "costa": 2031,
+   "resto": 1278,
+   "costa_antes": 2025,
+   "resto_antes": 1307
+  },
+  {
+   "fin": "2026-10-11",
+   "costa": 2103,
+   "resto": 1391,
+   "costa_antes": 1929,
+   "resto_antes": 1339
+  },
+  {
+   "fin": "2026-10-18",
+   "costa": 1977,
+   "resto": 1396,
+   "costa_antes": 1965,
+   "resto_antes": 1247
+  },
+  {
+   "fin": "2026-10-25",
+   "costa": 2085,
+   "resto": 1294,
+   "costa_antes": 1915,
+   "resto_antes": 1299
+  },
+  {
+   "fin": "2026-11-01",
+   "costa": 2067,
+   "resto": 1306,
+   "costa_antes": 1948,
+   "resto_antes": 1238
+  },
+  {
+   "fin": "2026-11-08",
+   "costa": 2196,
+   "resto": 1311,
+   "costa_antes": 1928,
+   "resto_antes": 1255
+  },
+  {
+   "fin": "2026-11-15",
+   "costa": 2181,
+   "resto": 1335,
+   "costa_antes": 1807,
+   "resto_antes": 1270
+  },
+  {
+   "fin": "2026-11-22",
+   "costa": 2580,
+   "resto": 1395,
+   "costa_antes": 1865,
+   "resto_antes": 1301
+  },
+  {
+   "fin": "2026-11-29",
+   "costa": 2747,
+   "resto": 1390,
+   "costa_antes": 1930,
+   "resto_antes": 1281
+  },
+  {
+   "fin": "2026-12-06",
+   "costa": 2784,
+   "resto": 1308,
+   "costa_antes": 1954,
+   "resto_antes": 1305
+  },
+  {
+   "fin": "2026-12-13",
+   "costa": 3048,
+   "resto": 1395,
+   "costa_antes": 1921,
+   "resto_antes": 1272
+  },
+  {
+   "fin": "2026-12-20",
+   "costa": 3601,
+   "resto": 1408,
+   "costa_antes": 1912,
+   "resto_antes": 1310
+  },
+  {
+   "fin": "2026-12-27",
+   "costa": 3908,
+   "resto": 1318,
+   "costa_antes": 1925,
+   "resto_antes": 1392
+  }
+ ],
+ "registro": {
+  "sinadef": {
+   "2018": 116430,
+   "2019": 129952,
+   "2020": 230495,
+   "2021": 260693,
+   "2022": 160980,
+   "2023": 128067,
+   "2024": 158561,
+   "2025": 169714
+  },
+  "civil": {
+   "2018": {
+    "n": 151690,
+    "fuente": "INEI"
+   },
+   "2019": {
+    "n": 157680,
+    "fuente": "INEI"
+   },
+   "2020": {
+    "n": 240915,
+    "fuente": "INEI"
+   },
+   "2021": {
+    "n": 273349,
+    "fuente": "INEI"
+   },
+   "2022": {
+    "n": 175014,
+    "fuente": "INEI"
+   },
+   "2023": {
+    "n": 168081,
+    "fuente": "INEI"
+   },
+   "2024": {
+    "n": 162119,
+    "fuente": "RENIEC"
+   },
+   "2025": {
+    "n": 173976,
+    "fuente": "RENIEC"
+   }
+  },
+  "nota": "Defunciones inscritas en el Registro Civil. INEI 2018–2023; RENIEC 2024–2025 (comunicado de julio de 2026). Se cuentan por inscripción, no siempre por fecha de muerte. Las dos fuentes difieren algo entre sí: para 2023, INEI publica 168,081 y RENIEC 166,603.",
+  "fuentes": {
+   "INEI 2018–2022": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1923/libro.pdf",
+   "INEI 2019–2023": "https://cdn.www.gob.pe/uploads/document/file/7328714/6256673-estadisticas-vitales-nacimientos-defunciones-matrimonios-y-divorcios-2023(2).pdf",
+   "RENIEC 2021–2026": "https://www.gob.pe/institucion/reniec/noticias/1423362-reniec-revela-record-historico-en-fiestas-patrias-peru-supera-los-37-millones-de-identificados-y-crece-2-4-millones-desde-2018"
+  }
+ }
+}

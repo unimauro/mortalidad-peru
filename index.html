@@ -85,6 +85,7 @@
       <a href="#causas">Causas</a>
       <a href="#metabolico">Metabólico</a>
       <a href="#criminalidad">Criminalidad</a>
+      <a href="exceso-mortalidad.html" style="color:var(--brand);font-weight:600">Exceso 2026</a>
       <a href="homicidios.html" style="color:var(--brand);font-weight:600">Homicidios · INEI</a>
       <a href="#mapa">Mapa</a>
       <a href="#cancer">Cáncer</a>
@@ -104,6 +105,7 @@
     <a href="#causas">Principales causas</a>
     <a href="#metabolico">Metabólico / cardiovascular</a>
     <a href="#criminalidad">Criminalidad</a>
+    <a href="exceso-mortalidad.html" style="color:var(--brand);font-weight:600">Exceso de mortalidad 2026 →</a>
     <a href="homicidios.html" style="color:var(--brand);font-weight:600">Homicidios y la cifra del INEI →</a>
     <a href="suicidios-homicidios.html" style="color:var(--brand);font-weight:600">Suicidios: el mapa viral verificado →</a>
     <a href="#accidentes">Accidentes</a>
@@ -158,6 +160,27 @@
   </div>
 </section>
 
+<!-- DESTACADO: EXCESO DE MORTALIDAD -->
+<section class="blk" id="exceso" style="padding:4px 0 16px">
+  <div class="wrap">
+    <a href="exceso-mortalidad.html" style="text-decoration:none;color:inherit;display:block">
+      <div class="card" style="border-left:5px solid var(--brand);display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1;min-width:230px">
+          <h2 style="margin:.15em 0 .3em">Desde mediados de noviembre mueren más personas de lo habitual en la costa</h2>
+          <p class="hint" style="margin:0" id="excesoTxt">Seguimiento diario por semana, región, edad y causa.</p>
+        </div>
+        <span class="paybtn" style="white-space:nowrap">Ver los datos</span>
+      </div>
+    </a>
+  </div>
+</section>
+<script>
+fetch('data/processed/exceso.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  const n=v=>v.toLocaleString('es-PE'),p=d.meta.corte.split('-');
+  document.getElementById('excesoTxt').textContent=`${n(d.total.ahora)} muertes en el país desde el 16 de noviembre, frente a ${n(d.total.antes)} en las mismas fechas del año anterior. Datos preliminares hasta el ${p[2]}/${p[1]}/${p[0]}, actualizados cada día.`;
+}).catch(()=>{});
+</script>
+
 <!-- DESTACADO: HOMICIDIOS / INEI -->
 <section class="blk" id="destacado" style="padding-top:4px">
   <div class="wrap">
@@ -200,7 +223,7 @@
     <div class="sec-head">
       <div class="eyebrow">Panorama</div>
       <h2>Defunciones registradas por año</h2>
-      <p>Total de fallecimientos inscritos en SINADEF. Las bandas sombreadas marcan quiebres de la serie: pandemia COVID-19 (2020–2022) y el año en curso, siempre parcial.</p>
+      <p>Total de fallecimientos inscritos en SINADEF. Las bandas sombreadas marcan quiebres de la serie: pandemia COVID-19 (2020–2022) y el año en curso, siempre parcial. <b>El bajón de 2023 no es real:</b> ese año SINADEF quedó incompleto (128 mil muertes, frente a 168 mil en el Registro Civil). <a href="exceso-mortalidad.html#registro">Por qué</a>.</p>
     </div>
     <div class="card">
       <div class="chart tall" id="ch_general"></div>

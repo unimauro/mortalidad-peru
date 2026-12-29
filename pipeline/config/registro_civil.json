@@ -1,0 +1,18 @@
+{
+  "nota": "Defunciones inscritas en el Registro Civil. INEI 2018–2023; RENIEC 2024–2025 (comunicado de julio de 2026). Se cuentan por inscripción, no siempre por fecha de muerte. Las dos fuentes difieren algo entre sí: para 2023, INEI publica 168,081 y RENIEC 166,603.",
+  "serie": {
+    "2018": {"n": 151690, "fuente": "INEI"},
+    "2019": {"n": 157680, "fuente": "INEI"},
+    "2020": {"n": 240915, "fuente": "INEI"},
+    "2021": {"n": 273349, "fuente": "INEI"},
+    "2022": {"n": 175014, "fuente": "INEI"},
+    "2023": {"n": 168081, "fuente": "INEI"},
+    "2024": {"n": 162119, "fuente": "RENIEC"},
+    "2025": {"n": 173976, "fuente": "RENIEC"}
+  },
+  "fuentes": {
+    "INEI 2018–2022": "https://www.inei.gob.pe/media/MenuRecursivo/publicaciones_digitales/Est/Lib1923/libro.pdf",
+    "INEI 2019–2023": "https://cdn.www.gob.pe/uploads/document/file/7328714/6256673-estadisticas-vitales-nacimientos-defunciones-matrimonios-y-divorcios-2023(2).pdf",
+    "RENIEC 2021–2026": "https://www.gob.pe/institucion/reniec/noticias/1423362-reniec-revela-record-historico-en-fiestas-patrias-peru-supera-los-37-millones-de-identificados-y-crece-2-4-millones-desde-2018"
+  }
+}

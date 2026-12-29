@@ -1,0 +1,38 @@
+name: Actualizar exceso de mortalidad (diario)
+
+on:
+  schedule:
+    - cron: "30 18 * * *"   # 13:30 en Perú; el MINSA publica el corte hacia el mediodía
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data          # comparte turno con la actualización mensual
+  cancel-in-progress: false
+
+jobs:
+  exceso:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar SINADEF
+        run: python pipeline/descargar.py
+      - name: Comparar con el año anterior
+        run: python pipeline/exceso.py   # se detiene sin sobrescribir si el corte llega dañado o atrasado
+      - name: Publicar si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed/exceso.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "datos: exceso de mortalidad, corte diario de SINADEF"
+            git push
+          fi

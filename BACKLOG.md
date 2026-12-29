@@ -1,5 +1,19 @@
 # Backlog — Observatorio de Mortalidad del Perú
 
+## Exceso de mortalidad (`exceso-mortalidad.html`, 28-dic-2026)
+
+Hecho:
+- `pipeline/exceso.py` compara las muertes desde el 16-nov-2026 con las mismas fechas del año
+  anterior y escribe `data/processed/exceso.json`. No sobrescribe si el corte llega atrasado o dañado.
+- `.github/workflows/exceso-diario.yml` lo ejecuta cada día a las 13:30 (Perú).
+- Aviso en la portada de que SINADEF quedó incompleto en 2023 (comparado con el Registro Civil).
+
+Pendiente:
+- [ ] Actualizar a mano `pipeline/config/registro_civil.json` cuando INEI o RENIEC publiquen cifras nuevas.
+- [ ] Desde el 16-nov-2027 el año de referencia ya incluye este aumento: cambiar la comparación.
+- [ ] Modelo estadístico de exceso (varios años de base, estacionalidad), con revisión de un epidemiólogo.
+- [ ] `ANIO_MAX` en `pipeline/procesar.py` está fijo en 2026: ampliarlo cuando empiece 2027.
+
 ## Homicidios: tendencia mensual + contexto INEI + preservación (9-dic-2026)
 
 Hecho:
