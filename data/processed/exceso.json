@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generado": "2026-12-28",
-  "corte": "2026-12-27",
+  "generado": "2026-12-29",
+  "corte": "2026-12-28",
   "inicio": "2026-11-16",
-  "dias": 42,
+  "dias": 43,
   "anio_referencia": 2025,
-  "desde_28": "2026-11-30",
+  "desde_28": "2026-12-01",
   "costa": [
    "ANCASH",
    "CALLAO",
@@ -20,264 +20,264 @@
  },
  "total": {
   "nombre": "Todo el país",
-  "antes": 19339,
-  "ahora": 26882,
-  "dif": 7543,
-  "pct": 39.0
+  "antes": 19828,
+  "ahora": 27683,
+  "dif": 7855,
+  "pct": 39.62
  },
  "zonas": [
   {
    "nombre": "Costa",
-   "antes": 11476,
-   "ahora": 18668,
-   "dif": 7192,
-   "pct": 62.67
+   "antes": 11775,
+   "ahora": 19244,
+   "dif": 7469,
+   "pct": 63.43
   },
   {
    "nombre": "Resto del país",
-   "antes": 7863,
-   "ahora": 8214,
-   "dif": 351,
-   "pct": 4.46
+   "antes": 8053,
+   "ahora": 8439,
+   "dif": 386,
+   "pct": 4.79
   }
  ],
  "diario": {
-  "ultimos7": 747,
-  "antes": 470
+  "ultimos7": 731,
+  "antes": 474
  },
  "dengue": {
-  "ahora": 734,
+  "ahora": 788,
   "antes": 6,
-  "pct_de_la_diferencia": 9.7
+  "pct_de_la_diferencia": 10.0
  },
  "edades": [
   {
    "nombre": "Menos de 1 año",
-   "antes": 527,
-   "ahora": 527,
-   "dif": 0,
-   "pct": 0.0
+   "antes": 539,
+   "ahora": 546,
+   "dif": 7,
+   "pct": 1.3
   },
   {
    "nombre": "1 a 14",
-   "antes": 295,
-   "ahora": 443,
-   "dif": 148,
-   "pct": 50.17
+   "antes": 303,
+   "ahora": 458,
+   "dif": 155,
+   "pct": 51.16
   },
   {
    "nombre": "15 a 29",
-   "antes": 784,
-   "ahora": 1111,
-   "dif": 327,
-   "pct": 41.71
+   "antes": 801,
+   "ahora": 1142,
+   "dif": 341,
+   "pct": 42.57
   },
   {
    "nombre": "30 a 44",
-   "antes": 1305,
-   "ahora": 1699,
-   "dif": 394,
-   "pct": 30.19
+   "antes": 1349,
+   "ahora": 1750,
+   "dif": 401,
+   "pct": 29.73
   },
   {
    "nombre": "45 a 59",
-   "antes": 2502,
-   "ahora": 3107,
-   "dif": 605,
-   "pct": 24.18
+   "antes": 2561,
+   "ahora": 3210,
+   "dif": 649,
+   "pct": 25.34
   },
   {
    "nombre": "60 a 69",
-   "antes": 2742,
-   "ahora": 3560,
-   "dif": 818,
-   "pct": 29.83
+   "antes": 2796,
+   "ahora": 3641,
+   "dif": 845,
+   "pct": 30.22
   },
   {
    "nombre": "70 a 79",
-   "antes": 3938,
-   "ahora": 5394,
-   "dif": 1456,
-   "pct": 36.97
+   "antes": 4044,
+   "ahora": 5558,
+   "dif": 1514,
+   "pct": 37.44
   },
   {
    "nombre": "80 a más",
-   "antes": 7246,
-   "ahora": 11041,
-   "dif": 3795,
-   "pct": 52.37
+   "antes": 7435,
+   "ahora": 11378,
+   "dif": 3943,
+   "pct": 53.03
   }
  ],
  "lugares": [
   {
    "nombre": "EESS",
-   "antes": 9238,
-   "ahora": 13912,
-   "dif": 4674,
-   "pct": 50.6
+   "antes": 9479,
+   "ahora": 14297,
+   "dif": 4818,
+   "pct": 50.83
   },
   {
    "nombre": "DOMICILIO",
-   "antes": 8794,
-   "ahora": 11532,
-   "dif": 2738,
-   "pct": 31.13
+   "antes": 9001,
+   "ahora": 11921,
+   "dif": 2920,
+   "pct": 32.44
   },
   {
    "nombre": "EN TRANSITO",
-   "antes": 284,
-   "ahora": 368,
-   "dif": 84,
-   "pct": 29.58
+   "antes": 294,
+   "ahora": 371,
+   "dif": 77,
+   "pct": 26.19
   },
   {
    "nombre": "OTRO",
-   "antes": 447,
-   "ahora": 481,
-   "dif": 34,
-   "pct": 7.61
+   "antes": 457,
+   "ahora": 493,
+   "dif": 36,
+   "pct": 7.88
   },
   {
    "nombre": "VIA PUBLICA",
-   "antes": 484,
-   "ahora": 514,
-   "dif": 30,
-   "pct": 6.2
+   "antes": 502,
+   "ahora": 524,
+   "dif": 22,
+   "pct": 4.38
   },
   {
    "nombre": "CENTRO LABORAL",
-   "antes": 57,
+   "antes": 59,
    "ahora": 53,
-   "dif": -4,
-   "pct": -7.02
+   "dif": -6,
+   "pct": -10.17
   },
   {
    "nombre": "IGNORADO",
-   "antes": 35,
-   "ahora": 22,
-   "dif": -13,
-   "pct": -37.14
+   "antes": 36,
+   "ahora": 24,
+   "dif": -12,
+   "pct": -33.33
   }
  ],
  "causas": [
   {
    "nombre": "Causa no codificada",
-   "antes": 2807,
-   "ahora": 4267,
-   "dif": 1460,
-   "pct": 52.01
+   "antes": 2878,
+   "ahora": 4407,
+   "dif": 1529,
+   "pct": 53.13
   },
   {
    "nombre": "Influenza y neumonía",
-   "antes": 1475,
-   "ahora": 2923,
-   "dif": 1448,
-   "pct": 98.17
+   "antes": 1508,
+   "ahora": 3005,
+   "dif": 1497,
+   "pct": 99.27
   },
   {
    "nombre": "Enf. isquémicas del corazón",
-   "antes": 1102,
-   "ahora": 1866,
-   "dif": 764,
-   "pct": 69.33
+   "antes": 1132,
+   "ahora": 1927,
+   "dif": 795,
+   "pct": 70.23
   },
   {
    "nombre": "Otras causas",
-   "antes": 2714,
-   "ahora": 3442,
-   "dif": 728,
-   "pct": 26.82
+   "antes": 2781,
+   "ahora": 3550,
+   "dif": 769,
+   "pct": 27.65
   },
   {
    "nombre": "Otras infecciosas/parasitarias",
-   "antes": 500,
-   "ahora": 1208,
-   "dif": 708,
-   "pct": 141.6
+   "antes": 509,
+   "ahora": 1265,
+   "dif": 756,
+   "pct": 148.53
   },
   {
    "nombre": "Otras enf. respiratorias",
-   "antes": 1655,
-   "ahora": 2153,
-   "dif": 498,
-   "pct": 30.09
+   "antes": 1706,
+   "ahora": 2210,
+   "dif": 504,
+   "pct": 29.54
   },
   {
    "nombre": "Diabetes mellitus",
-   "antes": 675,
-   "ahora": 1010,
-   "dif": 335,
-   "pct": 49.63
+   "antes": 699,
+   "ahora": 1039,
+   "dif": 340,
+   "pct": 48.64
   },
   {
    "nombre": "Enfermedades hipertensivas",
-   "antes": 1007,
-   "ahora": 1331,
-   "dif": 324,
-   "pct": 32.17
+   "antes": 1039,
+   "ahora": 1368,
+   "dif": 329,
+   "pct": 31.67
   },
   {
    "nombre": "Tumores (cáncer)",
-   "antes": 3120,
-   "ahora": 3365,
-   "dif": 245,
+   "antes": 3199,
+   "ahora": 3450,
+   "dif": 251,
    "pct": 7.85
   },
   {
    "nombre": "Otras enf. cardiovasculares",
-   "antes": 758,
-   "ahora": 993,
-   "dif": 235,
-   "pct": 31.0
+   "antes": 772,
+   "ahora": 1020,
+   "dif": 248,
+   "pct": 32.12
   },
   {
    "nombre": "Signos/síntomas mal definidos",
-   "antes": 745,
-   "ahora": 924,
-   "dif": 179,
-   "pct": 24.03
+   "antes": 761,
+   "ahora": 949,
+   "dif": 188,
+   "pct": 24.7
   },
   {
    "nombre": "Enfermedad renal crónica",
-   "antes": 575,
-   "ahora": 750,
-   "dif": 175,
-   "pct": 30.43
-  },
-  {
-   "nombre": "Enf. crónicas del hígado",
-   "antes": 514,
-   "ahora": 681,
-   "dif": 167,
-   "pct": 32.49
+   "antes": 588,
+   "ahora": 773,
+   "dif": 185,
+   "pct": 31.46
   },
   {
    "nombre": "Enf. cerebrovasculares",
-   "antes": 651,
-   "ahora": 812,
-   "dif": 161,
-   "pct": 24.73
+   "antes": 665,
+   "ahora": 836,
+   "dif": 171,
+   "pct": 25.71
+  },
+  {
+   "nombre": "Enf. crónicas del hígado",
+   "antes": 530,
+   "ahora": 692,
+   "dif": 162,
+   "pct": 30.57
   },
   {
    "nombre": "Otros accidentes",
-   "antes": 15,
+   "antes": 17,
    "ahora": 104,
-   "dif": 89,
-   "pct": 593.33
+   "dif": 87,
+   "pct": 511.76
   },
   {
    "nombre": "Enf. respiratorias crónicas (EPOC)",
-   "antes": 142,
-   "ahora": 200,
+   "antes": 148,
+   "ahora": 206,
    "dif": 58,
-   "pct": 40.85
+   "pct": 39.19
   },
   {
    "nombre": "Accidentes de tránsito",
-   "antes": 66,
-   "ahora": 102,
-   "dif": 36,
-   "pct": 54.55
+   "antes": 68,
+   "ahora": 103,
+   "dif": 35,
+   "pct": 51.47
   },
   {
    "nombre": "COVID-19",
@@ -294,6 +294,13 @@
    "pct": 83.33
   },
   {
+   "nombre": "Homicidios / agresiones",
+   "antes": 18,
+   "ahora": 22,
+   "dif": 4,
+   "pct": 22.22
+  },
+  {
    "nombre": "Intención no determinada",
    "antes": 10,
    "ahora": 14,
@@ -301,23 +308,16 @@
    "pct": 40.0
   },
   {
-   "nombre": "Homicidios / agresiones",
-   "antes": 18,
-   "ahora": 20,
-   "dif": 2,
-   "pct": 11.11
+   "nombre": "Tuberculosis",
+   "antes": 156,
+   "ahora": 157,
+   "dif": 1,
+   "pct": 0.64
   },
   {
    "nombre": "Exposición al fuego/humo",
    "antes": 2,
    "ahora": 2,
-   "dif": 0,
-   "pct": 0.0
-  },
-  {
-   "nombre": "Tuberculosis",
-   "antes": 152,
-   "ahora": 152,
    "dif": 0,
    "pct": 0.0
   },
@@ -329,6 +329,13 @@
    "pct": -3.57
   },
   {
+   "nombre": "Suicidios (autoinfligidas)",
+   "antes": 19,
+   "ahora": 17,
+   "dif": -2,
+   "pct": -10.53
+  },
+  {
    "nombre": "Intoxicaciones accidentales",
    "antes": 5,
    "ahora": 2,
@@ -336,367 +343,360 @@
    "pct": -60.0
   },
   {
-   "nombre": "Suicidios (autoinfligidas)",
-   "antes": 19,
-   "ahora": 16,
-   "dif": -3,
-   "pct": -15.79
-  },
-  {
    "nombre": "Caídas",
-   "antes": 29,
+   "antes": 31,
    "ahora": 16,
-   "dif": -13,
-   "pct": -44.83
+   "dif": -15,
+   "pct": -48.39
   },
   {
    "nombre": "VIH / sida",
    "antes": 141,
-   "ahora": 115,
-   "dif": -26,
-   "pct": -18.44
+   "ahora": 118,
+   "dif": -23,
+   "pct": -16.31
   },
   {
    "nombre": "Perinatales y congénitas",
-   "antes": 407,
-   "ahora": 366,
-   "dif": -41,
-   "pct": -10.07
+   "antes": 411,
+   "ahora": 383,
+   "dif": -28,
+   "pct": -6.81
   }
  ],
  "departamentos": [
   {
    "nombre": "LIMA",
-   "antes": 4162,
-   "ahora": 6647,
-   "dif": 2485,
-   "pct": 59.71,
+   "antes": 4169,
+   "ahora": 6690,
+   "dif": 2521,
+   "pct": 60.47,
    "costa": true
   },
   {
    "nombre": "LA LIBERTAD",
-   "antes": 766,
-   "ahora": 1758,
-   "dif": 992,
-   "pct": 129.5,
+   "antes": 776,
+   "ahora": 1797,
+   "dif": 1021,
+   "pct": 131.57,
    "costa": true
   },
   {
    "nombre": "LAMBAYEQUE",
-   "antes": 576,
-   "ahora": 1349,
-   "dif": 773,
-   "pct": 134.2,
+   "antes": 566,
+   "ahora": 1392,
+   "dif": 826,
+   "pct": 145.94,
    "costa": true
   },
   {
    "nombre": "PIURA",
-   "antes": 768,
-   "ahora": 1238,
-   "dif": 470,
-   "pct": 61.2,
+   "antes": 771,
+   "ahora": 1255,
+   "dif": 484,
+   "pct": 62.78,
    "costa": true
   },
   {
    "nombre": "ANCASH",
-   "antes": 524,
-   "ahora": 853,
-   "dif": 329,
-   "pct": 62.79,
+   "antes": 526,
+   "ahora": 863,
+   "dif": 337,
+   "pct": 64.07,
    "costa": true
   },
   {
    "nombre": "CALLAO",
-   "antes": 425,
-   "ahora": 723,
-   "dif": 298,
-   "pct": 70.12,
+   "antes": 419,
+   "ahora": 726,
+   "dif": 307,
+   "pct": 73.27,
    "costa": true
   },
   {
    "nombre": "ICA",
    "antes": 398,
-   "ahora": 602,
-   "dif": 204,
-   "pct": 51.26,
+   "ahora": 601,
+   "dif": 203,
+   "pct": 51.01,
    "costa": true
   },
   {
    "nombre": "TUMBES",
-   "antes": 92,
-   "ahora": 171,
-   "dif": 79,
-   "pct": 85.87,
+   "antes": 93,
+   "ahora": 169,
+   "dif": 76,
+   "pct": 81.72,
    "costa": true
   },
   {
    "nombre": "CAJAMARCA",
-   "antes": 467,
-   "ahora": 518,
-   "dif": 51,
-   "pct": 10.92,
+   "antes": 459,
+   "ahora": 517,
+   "dif": 58,
+   "pct": 12.64,
    "costa": false
   },
   {
    "nombre": "TACNA",
-   "antes": 126,
-   "ahora": 175,
-   "dif": 49,
-   "pct": 38.89,
-   "costa": false
-  },
-  {
-   "nombre": "AREQUIPA",
-   "antes": 616,
-   "ahora": 663,
-   "dif": 47,
-   "pct": 7.63,
+   "antes": 123,
+   "ahora": 168,
+   "dif": 45,
+   "pct": 36.59,
    "costa": false
   },
   {
    "nombre": "JUNIN",
-   "antes": 523,
-   "ahora": 570,
-   "dif": 47,
-   "pct": 8.99,
+   "antes": 526,
+   "ahora": 569,
+   "dif": 43,
+   "pct": 8.17,
    "costa": false
   },
   {
    "nombre": "HUANCAVELICA",
-   "antes": 141,
-   "ahora": 177,
-   "dif": 36,
-   "pct": 25.53,
+   "antes": 142,
+   "ahora": 183,
+   "dif": 41,
+   "pct": 28.87,
+   "costa": false
+  },
+  {
+   "nombre": "AREQUIPA",
+   "antes": 623,
+   "ahora": 660,
+   "dif": 37,
+   "pct": 5.94,
    "costa": false
   },
   {
    "nombre": "HUANUCO",
-   "antes": 318,
-   "ahora": 346,
-   "dif": 28,
-   "pct": 8.81,
+   "antes": 326,
+   "ahora": 352,
+   "dif": 26,
+   "pct": 7.98,
    "costa": false
   },
   {
    "nombre": "MADRE DE DIOS",
-   "antes": 82,
+   "antes": 83,
    "ahora": 107,
-   "dif": 25,
-   "pct": 30.49,
+   "dif": 24,
+   "pct": 28.92,
    "costa": false
   },
   {
    "nombre": "UCAYALI",
    "antes": 216,
-   "ahora": 241,
-   "dif": 25,
-   "pct": 11.57,
-   "costa": false
-  },
-  {
-   "nombre": "AYACUCHO",
-   "antes": 252,
-   "ahora": 266,
-   "dif": 14,
-   "pct": 5.56,
+   "ahora": 239,
+   "dif": 23,
+   "pct": 10.65,
    "costa": false
   },
   {
    "nombre": "APURIMAC",
    "antes": 170,
-   "ahora": 180,
-   "dif": 10,
-   "pct": 5.88,
+   "ahora": 185,
+   "dif": 15,
+   "pct": 8.82,
    "costa": false
   },
   {
    "nombre": "PASCO",
-   "antes": 94,
-   "ahora": 104,
-   "dif": 10,
-   "pct": 10.64,
+   "antes": 90,
+   "ahora": 105,
+   "dif": 15,
+   "pct": 16.67,
+   "costa": false
+  },
+  {
+   "nombre": "AYACUCHO",
+   "antes": 255,
+   "ahora": 264,
+   "dif": 9,
+   "pct": 3.53,
    "costa": false
   },
   {
    "nombre": "MOQUEGUA",
    "antes": 69,
-   "ahora": 78,
-   "dif": 9,
-   "pct": 13.04,
+   "ahora": 77,
+   "dif": 8,
+   "pct": 11.59,
    "costa": false
   },
   {
    "nombre": "CUSCO",
-   "antes": 557,
-   "ahora": 552,
-   "dif": -5,
-   "pct": -0.9,
+   "antes": 555,
+   "ahora": 546,
+   "dif": -9,
+   "pct": -1.62,
    "costa": false
   },
   {
    "nombre": "PUNO",
-   "antes": 632,
-   "ahora": 611,
-   "dif": -21,
-   "pct": -3.32,
+   "antes": 636,
+   "ahora": 619,
+   "dif": -17,
+   "pct": -2.67,
    "costa": false
   },
   {
    "nombre": "AMAZONAS",
-   "antes": 122,
-   "ahora": 90,
-   "dif": -32,
-   "pct": -26.23,
+   "antes": 121,
+   "ahora": 86,
+   "dif": -35,
+   "pct": -28.93,
    "costa": false
   },
   {
    "nombre": "LORETO",
-   "antes": 430,
+   "antes": 428,
    "ahora": 372,
-   "dif": -58,
-   "pct": -13.49,
+   "dif": -56,
+   "pct": -13.08,
    "costa": false
   },
   {
    "nombre": "SAN MARTIN",
-   "antes": 416,
-   "ahora": 331,
-   "dif": -85,
-   "pct": -20.43,
+   "antes": 429,
+   "ahora": 343,
+   "dif": -86,
+   "pct": -20.05,
    "costa": false
   }
  ],
  "semanas": [
   {
    "fin": "2026-09-06",
-   "costa": 1924,
-   "resto": 1286,
+   "costa": 1928,
+   "resto": 1288,
    "costa_antes": 2093,
-   "resto_antes": 1255
+   "resto_antes": 1256
   },
   {
    "fin": "2026-09-13",
    "costa": 1903,
-   "resto": 1325,
-   "costa_antes": 2095,
+   "resto": 1327,
+   "costa_antes": 2096,
    "resto_antes": 1256
   },
   {
    "fin": "2026-09-20",
-   "costa": 1849,
-   "resto": 1346,
+   "costa": 1851,
+   "resto": 1349,
    "costa_antes": 1968,
    "resto_antes": 1332
   },
   {
    "fin": "2026-09-27",
-   "costa": 1888,
-   "resto": 1311,
+   "costa": 1895,
+   "resto": 1315,
    "costa_antes": 2032,
    "resto_antes": 1313
   },
   {
    "fin": "2026-10-04",
-   "costa": 2031,
-   "resto": 1278,
+   "costa": 2033,
+   "resto": 1282,
    "costa_antes": 2025,
    "resto_antes": 1307
   },
   {
    "fin": "2026-10-11",
-   "costa": 2103,
-   "resto": 1391,
-   "costa_antes": 1929,
-   "resto_antes": 1339
+   "costa": 2112,
+   "resto": 1400,
+   "costa_antes": 1930,
+   "resto_antes": 1340
   },
   {
    "fin": "2026-10-18",
-   "costa": 1977,
-   "resto": 1396,
+   "costa": 1979,
+   "resto": 1405,
    "costa_antes": 1965,
    "resto_antes": 1247
   },
   {
    "fin": "2026-10-25",
-   "costa": 2085,
-   "resto": 1294,
+   "costa": 2093,
+   "resto": 1307,
    "costa_antes": 1915,
    "resto_antes": 1299
   },
   {
    "fin": "2026-11-01",
-   "costa": 2067,
-   "resto": 1306,
-   "costa_antes": 1948,
+   "costa": 2078,
+   "resto": 1314,
+   "costa_antes": 1950,
    "resto_antes": 1238
   },
   {
    "fin": "2026-11-08",
    "costa": 2196,
-   "resto": 1311,
-   "costa_antes": 1928,
+   "resto": 1314,
+   "costa_antes": 1929,
    "resto_antes": 1255
   },
   {
    "fin": "2026-11-15",
-   "costa": 2181,
-   "resto": 1335,
+   "costa": 2182,
+   "resto": 1337,
    "costa_antes": 1807,
-   "resto_antes": 1270
+   "resto_antes": 1271
   },
   {
    "fin": "2026-11-22",
-   "costa": 2580,
-   "resto": 1395,
-   "costa_antes": 1865,
+   "costa": 2592,
+   "resto": 1407,
+   "costa_antes": 1867,
    "resto_antes": 1301
   },
   {
    "fin": "2026-11-29",
-   "costa": 2747,
-   "resto": 1390,
-   "costa_antes": 1930,
-   "resto_antes": 1281
+   "costa": 2757,
+   "resto": 1401,
+   "costa_antes": 1931,
+   "resto_antes": 1282
   },
   {
    "fin": "2026-12-06",
-   "costa": 2784,
-   "resto": 1308,
-   "costa_antes": 1954,
-   "resto_antes": 1305
+   "costa": 2786,
+   "resto": 1310,
+   "costa_antes": 1957,
+   "resto_antes": 1306
   },
   {
    "fin": "2026-12-13",
-   "costa": 3048,
-   "resto": 1395,
-   "costa_antes": 1921,
-   "resto_antes": 1272
+   "costa": 3052,
+   "resto": 1396,
+   "costa_antes": 1922,
+   "resto_antes": 1275
   },
   {
    "fin": "2026-12-20",
-   "costa": 3601,
-   "resto": 1408,
+   "costa": 3605,
+   "resto": 1415,
    "costa_antes": 1912,
-   "resto_antes": 1310
+   "resto_antes": 1313
   },
   {
    "fin": "2026-12-27",
-   "costa": 3908,
-   "resto": 1318,
-   "costa_antes": 1925,
+   "costa": 4048,
+   "resto": 1391,
+   "costa_antes": 1927,
    "resto_antes": 1392
   }
  ],
  "registro": {
   "sinadef": {
-   "2018": 116430,
+   "2018": 116431,
    "2019": 129952,
    "2020": 230495,
-   "2021": 260693,
-   "2022": 160980,
+   "2021": 260692,
+   "2022": 160979,
    "2023": 128067,
-   "2024": 158561,
-   "2025": 169714
+   "2024": 158571,
+   "2025": 169745
   },
   "civil": {
    "2018": {
