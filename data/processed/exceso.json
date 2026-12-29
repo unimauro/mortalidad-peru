@@ -478,19 +478,19 @@
    "costa": false
   },
   {
-   "nombre": "UCAYALI",
-   "antes": 216,
-   "ahora": 241,
-   "dif": 25,
-   "pct": 11.57,
-   "costa": false
-  },
-  {
    "nombre": "MADRE DE DIOS",
    "antes": 82,
    "ahora": 107,
    "dif": 25,
    "pct": 30.49,
+   "costa": false
+  },
+  {
+   "nombre": "UCAYALI",
+   "antes": 216,
+   "ahora": 241,
+   "dif": 25,
+   "pct": 11.57,
    "costa": false
   },
   {
