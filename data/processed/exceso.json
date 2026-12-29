@@ -329,18 +329,18 @@
    "pct": -3.57
   },
   {
-   "nombre": "Suicidios (autoinfligidas)",
-   "antes": 19,
-   "ahora": 16,
-   "dif": -3,
-   "pct": -15.79
-  },
-  {
    "nombre": "Intoxicaciones accidentales",
    "antes": 5,
    "ahora": 2,
    "dif": -3,
    "pct": -60.0
+  },
+  {
+   "nombre": "Suicidios (autoinfligidas)",
+   "antes": 19,
+   "ahora": 16,
+   "dif": -3,
+   "pct": -15.79
   },
   {
    "nombre": "Caídas",
@@ -446,19 +446,19 @@
    "costa": false
   },
   {
-   "nombre": "JUNIN",
-   "antes": 523,
-   "ahora": 570,
-   "dif": 47,
-   "pct": 8.99,
-   "costa": false
-  },
-  {
    "nombre": "AREQUIPA",
    "antes": 616,
    "ahora": 663,
    "dif": 47,
    "pct": 7.63,
+   "costa": false
+  },
+  {
+   "nombre": "JUNIN",
+   "antes": 523,
+   "ahora": 570,
+   "dif": 47,
+   "pct": 8.99,
    "costa": false
   },
   {

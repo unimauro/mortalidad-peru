@@ -44,7 +44,7 @@ def hace_un_anio(d):
 
 
 def comparar(ahora, antes, orden=None):
-    claves = orden or sorted(set(ahora) | set(antes), key=lambda k: antes[k] - ahora[k])
+    claves = orden or sorted(set(ahora) | set(antes), key=lambda k: (antes[k] - ahora[k], k))
     return [{"nombre": k, "antes": antes[k], "ahora": ahora[k], "dif": ahora[k] - antes[k],
              "pct": round(100 * (ahora[k] / antes[k] - 1), 2) if antes[k] else None} for k in claves]
 
